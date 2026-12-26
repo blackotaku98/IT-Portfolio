@@ -1,0 +1,11 @@
+
+
+ComputerName     : google.com
+RemoteAddress    : [REDACTED]
+RemotePort       : 443
+InterfaceAlias   : Wi-Fi
+SourceAddress    : [REDACTED]
+TcpTestSucceeded : True
+
+
+
