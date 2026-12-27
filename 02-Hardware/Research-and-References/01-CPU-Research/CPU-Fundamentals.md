@@ -2,7 +2,7 @@
 
 
 
-1. #### Overview
+## 1\. Overview
 
 
 
@@ -12,11 +12,11 @@
 
 
 
-#### 2\. How a CPU Works
+## 2\. How a CPU Works
 
 
 
-##### 2.1 How does a CPU process instructions? 
+### 2.1 How Does a CPU Process Instructions?
 
 
 
@@ -33,35 +33,35 @@ The CPU works with several important components:
 * Registers: Small, fast storage locations inside the CPU.
 * Cache: Stores frequently accessed data and instructions for faster access.
 
-&#x20;
-
-##### 2.2 What is the fetch-decode-execute cycle?
 
 
-
-The fetch-decode-execute cycle describe the basic process a CPU uses to execute instructions.
+### 2.2 What Is the Fetch-Decode-Execute Cycle?
 
 
 
-###### Step 1:
+The fetch-decode-execute cycle describes the basic process a CPU uses to retrieve, interpret, and execute instructions.
+
+
+
+**Step 1: Fetch**
 
 
 
 * The CPU retrieves an instruction from memory.
-* The instruction is brought into the processing.
+* The instruction is loaded into the CPU for decoding.
 
 
 
-###### Step 2: Decode
+**Step 2: Decode**
 
 
 
-* The CPU interprets the instruction
+* The CPU interprets the instruction.
 * It determines what operation needs to be performed.
 
 
 
-###### Step 3: Execute
+**Step 3: Execute**
 
 
 
@@ -70,7 +70,7 @@ The fetch-decode-execute cycle describe the basic process a CPU uses to execute 
 
 
 
-###### Step 4: Repeat
+**Step 4: Repeat**
 
 
 
@@ -78,7 +78,7 @@ The fetch-decode-execute cycle describe the basic process a CPU uses to execute 
 
 
 
-##### 2.3 What is an instruction?
+### 2.3 What Is an Instruction?
 
 
 
@@ -93,55 +93,43 @@ Examples include:
 * ADD: Adds two values.
 * SUB: Subtracts one value from another.
 * LOAD: Loads data into a register.
-* STORE: Stores data into memory
+* STORE: Stores data into memory.
 * COMPARE: Compares two values.
 
-##### 
-
-##### 2.4 What I Learned
 
 
+### 2.4 What I Learned
 
-* How does the CPU retrieve instruction? The CPU retrieves instructions from memory using addresses that identify where the instructions are stored. Instruction may be supplied through CPU cache or fetched from RAM.
+
+
+* How does the CPU retrieve instructions? The CPU retrieves instructions using addresses that identify where they are stored. Instructions may be supplied from CPU cache or fetched from RAM.
 * What happens during decoding? During decoding, the CPU interprets the instruction to determine what operation needs to be performed and what data is required.
 * What happens during execution? During execution, the CPU performs the operation specified by the instruction. This could involve calculations, comparisons, or moving data.
 * Why are registers important? Registers are small, extremely fast storage locations inside the CPU. They temporarily hold data, instructions, and addresses that the processor needs while performing operations.
-* What is the difference between CPU cache and RAM? CPU cache is very fast memory located inside or closely integrated with the processor. It stores frequently accessed data and instructions. RAM is larger main memory that holds programs and data currently being used by the computer. Cache is generally faster but much smaller than RAM. 
+* What is the difference between CPU cache and RAM? CPU cache is very fast memory located inside or closely integrated with the processor. It stores frequently accessed data and instructions. RAM is larger main memory that holds programs and data currently being used by the computer. Cache is generally faster but much smaller than RAM.
 * The ALU performs arithmetic and logical operations.
 * The CU coordinates CPU operations.
 * Registers temporarily hold data and instructions inside the CPU.
 * CPU cache stores frequently accessed data and instructions.
-* The fetch-and-execute cycle describes how instructions are processed.
+* The fetch-decode-execute cycle describes how instructions are processed.
 
-##### 
 
-##### 2.5 Research Questions
 
-1. What is the difference between CPU cores and logical processors? A physical CPU core is an actual hardware processing unit capable of independently executing instructions. A logical processor is an execution context presented to the operating system. Technologies such as Simultaneous Multithreading (SMT) allow one physical to support multiple logical processors.
-2. How does CPU cache improve processing performance? CPU cache improves performance by storing frequently accessed instructions and data close to the processor cores. This allows the CPU to retrieve information faster instead of repeatedly accessing slower system RAM. Cache helps reduce processing delays.  
+### 2.5 Research Questions
+
+
+
+1. What is the difference between CPU cores and logical processors? A physical CPU core is an actual hardware processing unit capable of independently executing instructions. A logical processor is an execution context presented to the operating system. Technologies such as Simultaneous Multithreading (SMT) allow one physical CPU core to support multiple logical processors.
+2. How does CPU cache improve processing performance? CPU cache improves performance by storing frequently accessed instructions and data close to the processor cores. This allows the CPU to retrieve information faster instead of repeatedly accessing slower system RAM. Cache helps reduce processing delays.
 3. What is the difference between CPU base clock speed and boost clock speed? Base clock speed is the processor's specified baseline operating frequency. Boost clock speed is a higher frequency the processor can reach under suitable conditions. Boost frequency depends on factors such as temperature, power limits, and workload.
 4. How does CPU temperature affect performance? CPU temperature affects performance through clock-speed scaling and thermal throttling. The CPU can increase or decrease its clock speed depending on workload and operating conditions. When temperatures become too high, thermal throttling reduces CPU speed to control heat and protect the processor.
-5. What happens when a CPU reaches 100% utilization? 100% CPU utilization means all available processing capacity is being used. Additional tasks may have to wait for CPU processing time. High utilization can cause applications to slow down or become unresponsive, although it can be normal during demanding workloads. 
-6. How do different CPU architectures affect performance? CPU architecture determines how the processor is internally designed. It affects instructions per clock cycle (IPC), data access efficiency, power consumption, heat generation, and software compatibility and optimization. 
-7. What is the difference between single-core and multi-core performance? Single-core performance measures how quickly one CPU core processes instructions. Multi-core performance measures how the total processing throughput of multiple cores working in parallel. Programs designed for parallel processing can benefit from multiple cores, while some programs rely heavily on single-core performance.
-
-#### 
-
-#### 3\. CPU Specifications
+5. What happens when a CPU reaches 100% utilization? 100% CPU utilization means all available processing capacity is being used. Additional tasks may have to wait for CPU processing time. High utilization can cause applications to slow down or become unresponsive, although it can be normal during demanding workloads.
+6. How do different CPU architectures affect performance? CPU architecture determines how the processor is internally designed. It affects instructions per clock cycle (IPC), data access efficiency, power consumption, heat generation, and software compatibility and optimization.
+7. What is the difference between single-core and multi-core performance? Single-core performance measures how quickly one CPU core processes instructions. Multi-core performance measures the total processing throughput of multiple cores working in parallel. Programs designed for parallel processing can benefit from multiple cores, while some programs rely heavily on single-core performance.
 
 
 
-* Manufacturer: AMD
-* Model: Ryzen 5 7520U
-* Cores: 4
-* Threads: 8
-* Base Clock Speed: 2.8 GHz
-* Maximum Clock Speed: Up to 4.3 GHz
-* Architecture: Zen 2
-
-
-
-#### 4\. My Computer's CPU
+## 3\. CPU Specifications
 
 
 
@@ -155,11 +143,24 @@ Examples include:
 
 
 
-#### 5\. Important CPU Concepts
+## 4\. My Computer's CPU
 
 
 
-##### 5.1 CPU cores
+* Manufacturer: AMD
+* Model: Ryzen 5 7520U
+* Physical Cores: 4
+* Logical Processors: 8
+* Reported Maximum Clock Speed: 2801 MHz
+* Architecture: Zen 2
+
+
+
+## 5\. Important CPU Concepts
+
+
+
+### 5.1 CPU cores
 
 
 
@@ -167,23 +168,23 @@ CPU cores are physical processing units inside a processor. Each core can indepe
 
 
 
-##### 5.2 CPU threads
+### 5.2 CPU threads
 
 
 
-Threads are sequences if instructions that a processor handles. Technologies such as SMT allow one physical core to support multiple hardware threads.
+A software thread is a sequence of instructions that a program's execution follows. A hardware thread is an execution context supported by a CPU core. Simultaneous Multithreading (SMT) allows one physical CPU core to support multiple hardware threads, which the operating system sees as separate logical processors.
 
 
 
-##### 5.3 Clock speed
+### 5.3 Clock speed
 
 
 
-Clock speed measures how many clock cycles a CPU performs per second. IT is measured in Hertz (Hz), commonly gigahertz (GHz).
+Clock speed measures how many clock cycles a CPU performs per second. It is measured in Hertz (Hz), commonly gigahertz (GHz).
 
 
 
-##### 5.4 Cache memory
+### 5.4 Cache memory
 
 
 
@@ -191,7 +192,7 @@ CPU cache is small, high-speed memory that stores frequently accessed instructio
 
 
 
-##### 5.5 CPU Architecture
+### 5.5 CPU architecture
 
 
 
@@ -199,7 +200,7 @@ CPU architecture describes the internal design and organization of a processor. 
 
 
 
-##### 5.6 Thermal Throttling
+### 5.6 Thermal throttling
 
 
 
@@ -207,7 +208,7 @@ Thermal throttling occurs when a CPU reduces its operating frequency to control 
 
 
 
-##### 5.7 CPU Instructions
+### 5.7 CPU instructions
 
 
 
@@ -215,7 +216,7 @@ A CPU executes instructions that tell it what operations to perform, such as cal
 
 
 
-##### 5.8 Arithmetic and Logic Operations
+### 5.8 Arithmetic and logic operations
 
 
 
@@ -223,7 +224,7 @@ The Arithmetic Logic Unit (ALU) performs mathematical calculations and logical o
 
 
 
-##### 5.9 CPU Control Unit
+### 5.9 CPU control unit
 
 
 
@@ -231,15 +232,15 @@ The Control Unit (CU) coordinates CPU operations and directs the execution of in
 
 
 
-##### 5.10 CPU Performance
+### 5.10 CPU performance
 
 
 
 CPU performance depends on multiple factors, including core count, clock speed, architecture, cache, power limits, and cooling.
 
-#### 
 
-#### 6\. What I Learned
+
+## 6\. What I Learned
 
 
 
@@ -255,9 +256,9 @@ I also learned more about my laptop's CPU, including its manufacturer, model, nu
 
 
 
-#### 7\. Further Research Questions
+## 7\. Further Research Questions
 
-#### 
+
 
 1\. What are L1, L2, and L3 CPU cache, and how are they different?
 
@@ -273,21 +274,21 @@ I also learned more about my laptop's CPU, including its manufacturer, model, nu
 
 7\. What tools can be used to monitor CPU temperature, utilization, and clock speed in Windows?
 
-#### 
 
-#### 8\. References
+
+## 8\. References
 
 
 
 |Source|URL|
 |-|-|
-|AMD —— Ryzen 5 7520U Processor Specifications   |https://www.amd.com/en/products/apu/amd-ryzen-5-7520u|
-|Microsoft——Windows Processor Information and Management  |https://learn.microsoft.com/en-us/windows/|
-|Intel—— How CPUs Work and Processor Technology |https://www.intel.com/content/www/us/en/products/docs/processors/processor-numbers.html|
+|AMD - Ryzen 5 7520U Processor Specifications|https://www.amd.com/en/products/apu/amd-ryzen-5-7520u|
+|Microsoft - Windows Processor Groups and Logical Processors|https://learn.microsoft.com/en-us/windows/win32/procthread/processor-groups|
+|Intel - Processor Guidebook: The Basics from CPUs to ASICs|https://www.intel.com/content/www/us/en/newsroom/tech101/client-computing/processor-guidebook-the-basics-from-cpus-to-asics.html|
 
 
 
-#### 9\. Research Date
+## 9\. Research Date
 
 
 
