@@ -1,293 +1,294 @@
-"Name","RequiredServices","CanPauseAndContinue","CanShutdown","CanStop","DisplayName","DependentServices","MachineName","ServiceName","ServicesDependedOn","ServiceHandle","Status","ServiceType","StartType","Site","Container"
-"AarSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","AarSvc_79a47","System.ServiceProcess.ServiceController[]",".","AarSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"ADPSvc","System.ServiceProcess.ServiceController[]","False","False","False","Aggregated Data Platform Service","System.ServiceProcess.ServiceController[]",".","ADPSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"AdskLicensingService","System.ServiceProcess.ServiceController[]","False","True","True","Autodesk Desktop Licensing Service","System.ServiceProcess.ServiceController[]",".","AdskLicensingService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"ALG","System.ServiceProcess.ServiceController[]","False","False","False","Application Layer Gateway Service","System.ServiceProcess.ServiceController[]",".","ALG","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"AMD Crash Defender Service","System.ServiceProcess.ServiceController[]","False","True","True","AMD Crash Defender Service","System.ServiceProcess.ServiceController[]",".","AMD Crash Defender Service","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"AMD External Events Utility","System.ServiceProcess.ServiceController[]","False","True","True","AMD External Events Utility","System.ServiceProcess.ServiceController[]",".","AMD External Events Utility","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"AppIDSvc","System.ServiceProcess.ServiceController[]","False","False","False","Application Identity","System.ServiceProcess.ServiceController[]",".","AppIDSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"Appinfo","System.ServiceProcess.ServiceController[]","False","False","True","Application Information","System.ServiceProcess.ServiceController[]",".","Appinfo","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"AppReadiness","System.ServiceProcess.ServiceController[]","False","False","False","App Readiness","System.ServiceProcess.ServiceController[]",".","AppReadiness","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"AppXSvc","System.ServiceProcess.ServiceController[]","False","True","True","AppX Deployment Service (AppXSVC)","System.ServiceProcess.ServiceController[]",".","AppXSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"ApxSvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Virtual Audio Device Proxy Service","System.ServiceProcess.ServiceController[]",".","ApxSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"AudioEndpointBuilder","System.ServiceProcess.ServiceController[]","False","False","True","Windows Audio Endpoint Builder","System.ServiceProcess.ServiceController[]",".","AudioEndpointBuilder","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"Audiosrv","System.ServiceProcess.ServiceController[]","False","False","True","Windows Audio","System.ServiceProcess.ServiceController[]",".","Audiosrv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"AUEPLauncher","System.ServiceProcess.ServiceController[]","False","True","True","AMD User Experience Program Data Uploader","System.ServiceProcess.ServiceController[]",".","AUEPLauncher","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, InteractiveProcess","Automatic",,
-"autotimesvc","System.ServiceProcess.ServiceController[]","False","False","False","Cellular Time","System.ServiceProcess.ServiceController[]",".","autotimesvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"AxInstSV","System.ServiceProcess.ServiceController[]","False","False","False","ActiveX Installer (AxInstSV)","System.ServiceProcess.ServiceController[]",".","AxInstSV","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"BcastDVRUserService_79a47","System.ServiceProcess.ServiceController[]","False","False","False","BcastDVRUserService_79a47","System.ServiceProcess.ServiceController[]",".","BcastDVRUserService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"BDESVC","System.ServiceProcess.ServiceController[]","False","False","True","BitLocker Drive Encryption Service","System.ServiceProcess.ServiceController[]",".","BDESVC","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"BFE","System.ServiceProcess.ServiceController[]","False","False","True","Base Filtering Engine","System.ServiceProcess.ServiceController[]",".","BFE","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"BITS","System.ServiceProcess.ServiceController[]","False","False","True","Background Intelligent Transfer Service","System.ServiceProcess.ServiceController[]",".","BITS","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"BluetoothUserService_79a47","System.ServiceProcess.ServiceController[]","False","False","True","BluetoothUserService_79a47","System.ServiceProcess.ServiceController[]",".","BluetoothUserService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Manual",,
-"brave","System.ServiceProcess.ServiceController[]","False","False","False","Brave Update Service (brave)","System.ServiceProcess.ServiceController[]",".","brave","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Automatic",,
-"BraveElevationService","System.ServiceProcess.ServiceController[]","False","False","False","Brave Elevation Service (BraveElevationService)","System.ServiceProcess.ServiceController[]",".","BraveElevationService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"bravem","System.ServiceProcess.ServiceController[]","False","False","False","Brave Update Service (bravem)","System.ServiceProcess.ServiceController[]",".","bravem","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"BrokerInfrastructure","System.ServiceProcess.ServiceController[]","False","False","False","Background Tasks Infrastructure Service","System.ServiceProcess.ServiceController[]",".","BrokerInfrastructure","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"BTAGService","System.ServiceProcess.ServiceController[]","False","False","True","Bluetooth Audio Gateway Service","System.ServiceProcess.ServiceController[]",".","BTAGService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"BthAvctpSvc","System.ServiceProcess.ServiceController[]","False","False","True","AVCTP service","System.ServiceProcess.ServiceController[]",".","BthAvctpSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"bthserv","System.ServiceProcess.ServiceController[]","False","True","True","Bluetooth Support Service","System.ServiceProcess.ServiceController[]",".","bthserv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"camsvc","System.ServiceProcess.ServiceController[]","False","True","True","Capability Access Manager Service","System.ServiceProcess.ServiceController[]",".","camsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"CaptureService_79a47","System.ServiceProcess.ServiceController[]","False","False","False","CaptureService_79a47","System.ServiceProcess.ServiceController[]",".","CaptureService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","240","Manual",,
-"cbdhsvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","cbdhsvc_79a47","System.ServiceProcess.ServiceController[]",".","cbdhsvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Automatic",,
-"CDPSvc","System.ServiceProcess.ServiceController[]","False","False","True","Connected Devices Platform Service","System.ServiceProcess.ServiceController[]",".","CDPSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"CDPUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","CDPUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","CDPUserSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Automatic",,
-"CertPropSvc","System.ServiceProcess.ServiceController[]","False","False","False","Certificate Propagation","System.ServiceProcess.ServiceController[]",".","CertPropSvc","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"ClickToRunSvc","System.ServiceProcess.ServiceController[]","False","True","True","Microsoft Office Click-to-Run Service","System.ServiceProcess.ServiceController[]",".","ClickToRunSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"ClipSVC","System.ServiceProcess.ServiceController[]","False","False","False","Client License Service (ClipSVC)","System.ServiceProcess.ServiceController[]",".","ClipSVC","System.ServiceProcess.ServiceController[]",,"Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"CloudBackupRestoreSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","CloudBackupRestoreSvc_79a47","System.ServiceProcess.ServiceController[]",".","CloudBackupRestoreSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"COMSysApp","System.ServiceProcess.ServiceController[]","False","False","False","COM+ System Application","System.ServiceProcess.ServiceController[]",".","COMSysApp","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"ConsentUxUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","ConsentUxUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","ConsentUxUserSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"CoreMessagingRegistrar","System.ServiceProcess.ServiceController[]","False","False","False","CoreMessaging","System.ServiceProcess.ServiceController[]",".","CoreMessagingRegistrar","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"CredentialEnrollmentManagerUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","CredentialEnrollmentManagerUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","CredentialEnrollmentManagerUserSvc_79a47","System.ServiceProcess.ServiceController[]",,"Stopped","208","Manual",,
-"CryptSvc","System.ServiceProcess.ServiceController[]","False","True","True","Cryptographic Services","System.ServiceProcess.ServiceController[]",".","CryptSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"DcomLaunch","System.ServiceProcess.ServiceController[]","False","False","False","DCOM Server Process Launcher","System.ServiceProcess.ServiceController[]",".","DcomLaunch","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"dcsvc","System.ServiceProcess.ServiceController[]","False","False","False","Declared Configuration(DC) service","System.ServiceProcess.ServiceController[]",".","dcsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"defragsvc","System.ServiceProcess.ServiceController[]","False","False","False","Optimize drives","System.ServiceProcess.ServiceController[]",".","defragsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"DeviceAssociationBrokerSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","DeviceAssociationBrokerSvc_79a47","System.ServiceProcess.ServiceController[]",".","DeviceAssociationBrokerSvc_79a47","System.ServiceProcess.ServiceController[]",,"Stopped","224","Manual",,
-"DeviceAssociationService","System.ServiceProcess.ServiceController[]","False","True","True","Device Association Service","System.ServiceProcess.ServiceController[]",".","DeviceAssociationService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"DeviceInstall","System.ServiceProcess.ServiceController[]","False","False","True","Device Install Service","System.ServiceProcess.ServiceController[]",".","DeviceInstall","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"DevicePickerUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","DevicePickerUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","DevicePickerUserSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"DevicesFlowUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","DevicesFlowUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","DevicesFlowUserSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Manual",,
-"DevQueryBroker","System.ServiceProcess.ServiceController[]","False","False","False","DevQuery Background Discovery Broker","System.ServiceProcess.ServiceController[]",".","DevQueryBroker","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"Dhcp","System.ServiceProcess.ServiceController[]","False","True","True","DHCP Client","System.ServiceProcess.ServiceController[]",".","Dhcp","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"diagsvc","System.ServiceProcess.ServiceController[]","False","False","False","Diagnostic Execution Service","System.ServiceProcess.ServiceController[]",".","diagsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"DiagTrack","System.ServiceProcess.ServiceController[]","False","False","False","Connected User Experiences and Telemetry","System.ServiceProcess.ServiceController[]",".","DiagTrack","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Disabled",,
-"DispBrokerDesktopSvc","System.ServiceProcess.ServiceController[]","False","False","True","Display Policy Service","System.ServiceProcess.ServiceController[]",".","DispBrokerDesktopSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"DisplayEnhancementService","System.ServiceProcess.ServiceController[]","False","False","True","Display Enhancement Service","System.ServiceProcess.ServiceController[]",".","DisplayEnhancementService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"DmEnrollmentSvc","System.ServiceProcess.ServiceController[]","False","False","False","Device Management Enrollment Service","System.ServiceProcess.ServiceController[]",".","DmEnrollmentSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"dmwappushservice","System.ServiceProcess.ServiceController[]","False","False","False","Device Management Wireless Application Protocol (WAP) Push message Routing Service","System.ServiceProcess.ServiceController[]",".","dmwappushservice","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"Dnscache","System.ServiceProcess.ServiceController[]","False","False","False","DNS Client","System.ServiceProcess.ServiceController[]",".","Dnscache","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Automatic",,
-"DolbyDAXAPI","System.ServiceProcess.ServiceController[]","False","True","True","Dolby DAX API Service","System.ServiceProcess.ServiceController[]",".","DolbyDAXAPI","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"DoSvc","System.ServiceProcess.ServiceController[]","False","False","True","Delivery Optimization","System.ServiceProcess.ServiceController[]",".","DoSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"dot3svc","System.ServiceProcess.ServiceController[]","False","False","False","Wired AutoConfig","System.ServiceProcess.ServiceController[]",".","dot3svc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"DPS","System.ServiceProcess.ServiceController[]","False","True","True","Diagnostic Policy Service","System.ServiceProcess.ServiceController[]",".","DPS","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"DsmSvc","System.ServiceProcess.ServiceController[]","False","False","False","Device Setup Manager","System.ServiceProcess.ServiceController[]",".","DsmSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"DsSvc","System.ServiceProcess.ServiceController[]","False","False","True","Data Sharing Service","System.ServiceProcess.ServiceController[]",".","DsSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"DusmSvc","System.ServiceProcess.ServiceController[]","False","False","True","Data Usage","System.ServiceProcess.ServiceController[]",".","DusmSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"EapHost","System.ServiceProcess.ServiceController[]","False","False","False","Extensible Authentication Protocol","System.ServiceProcess.ServiceController[]",".","EapHost","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"edgeupdate","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Edge Update Service (edgeupdate)","System.ServiceProcess.ServiceController[]",".","edgeupdate","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Automatic",,
-"edgeupdatem","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Edge Update Service (edgeupdatem)","System.ServiceProcess.ServiceController[]",".","edgeupdatem","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"EFS","System.ServiceProcess.ServiceController[]","False","False","False","Encrypting File System (EFS)","System.ServiceProcess.ServiceController[]",".","EFS","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"ELANFPService","System.ServiceProcess.ServiceController[]","False","True","True","ELAN Service","System.ServiceProcess.ServiceController[]",".","ELANFPService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"ElanIapService","System.ServiceProcess.ServiceController[]","False","True","True","Elan Fw Update Service","System.ServiceProcess.ServiceController[]",".","ElanIapService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"ElevocService","System.ServiceProcess.ServiceController[]","False","True","True","Elevoc Control Service","System.ServiceProcess.ServiceController[]",".","ElevocService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"embeddedmode","System.ServiceProcess.ServiceController[]","False","False","False","Embedded Mode","System.ServiceProcess.ServiceController[]",".","embeddedmode","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"EntAppSvc","System.ServiceProcess.ServiceController[]","False","False","False","Enterprise App Management Service","System.ServiceProcess.ServiceController[]",".","EntAppSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"EventLog","System.ServiceProcess.ServiceController[]","False","True","True","Windows Event Log","System.ServiceProcess.ServiceController[]",".","EventLog","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"EventSystem","System.ServiceProcess.ServiceController[]","False","False","True","COM+ Event System","System.ServiceProcess.ServiceController[]",".","EventSystem","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"fdPHost","System.ServiceProcess.ServiceController[]","False","False","False","Function Discovery Provider Host","System.ServiceProcess.ServiceController[]",".","fdPHost","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"FDResPub","System.ServiceProcess.ServiceController[]","False","False","False","Function Discovery Resource Publication","System.ServiceProcess.ServiceController[]",".","FDResPub","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"fhsvc","System.ServiceProcess.ServiceController[]","False","False","False","File History Service","System.ServiceProcess.ServiceController[]",".","fhsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"FileSyncHelper","System.ServiceProcess.ServiceController[]","False","False","False","FileSyncHelper","System.ServiceProcess.ServiceController[]",".","FileSyncHelper","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"FlexNet Licensing Service 64","System.ServiceProcess.ServiceController[]","False","False","True","FlexNet Licensing Service 64","System.ServiceProcess.ServiceController[]",".","FlexNet Licensing Service 64","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"FontCache","System.ServiceProcess.ServiceController[]","False","True","True","Windows Font Cache Service","System.ServiceProcess.ServiceController[]",".","FontCache","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"FontCache3.0.0.0","System.ServiceProcess.ServiceController[]","False","False","False","Windows Presentation Foundation Font Cache 3.0.0.0","System.ServiceProcess.ServiceController[]",".","FontCache3.0.0.0","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"FrameServer","System.ServiceProcess.ServiceController[]","False","True","True","Windows Camera Frame Server","System.ServiceProcess.ServiceController[]",".","FrameServer","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"FrameServerMonitor","System.ServiceProcess.ServiceController[]","False","False","False","Windows Camera Frame Server Monitor","System.ServiceProcess.ServiceController[]",".","FrameServerMonitor","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"GameInputRedistService","System.ServiceProcess.ServiceController[]","False","False","True","GameInput Redist Service","System.ServiceProcess.ServiceController[]",".","GameInputRedistService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"GameInputSvc","System.ServiceProcess.ServiceController[]","False","False","False","GameInput Service","System.ServiceProcess.ServiceController[]",".","GameInputSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"GamingServices","System.ServiceProcess.ServiceController[]","False","True","True","Gaming Services","System.ServiceProcess.ServiceController[]",".","GamingServices","System.ServiceProcess.ServiceController[]",,"Running","528","Automatic",,
-"GamingServicesNet","System.ServiceProcess.ServiceController[]","False","False","True","Gaming Services","System.ServiceProcess.ServiceController[]",".","GamingServicesNet","System.ServiceProcess.ServiceController[]",,"Running","528","Automatic",,
-"GoogleChromeElevationService","System.ServiceProcess.ServiceController[]","False","False","False","Google Chrome Elevation Service (GoogleChromeElevationService)","System.ServiceProcess.ServiceController[]",".","GoogleChromeElevationService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"GoogleUpdaterInternalService160.0.8193.0","System.ServiceProcess.ServiceController[]","False","False","False","Google Updater Internal Service (GoogleUpdaterInternalService160.0.8193.0)","System.ServiceProcess.ServiceController[]",".","GoogleUpdaterInternalService160.0.8193.0","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Automatic",,
-"GoogleUpdaterService160.0.8193.0","System.ServiceProcess.ServiceController[]","False","False","False","Google Updater Service (GoogleUpdaterService160.0.8193.0)","System.ServiceProcess.ServiceController[]",".","GoogleUpdaterService160.0.8193.0","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Automatic",,
-"gpsvc","System.ServiceProcess.ServiceController[]","False","False","True","Group Policy Client","System.ServiceProcess.ServiceController[]",".","gpsvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Automatic",,
-"GraphicsPerfSvc","System.ServiceProcess.ServiceController[]","False","False","False","GraphicsPerfSvc","System.ServiceProcess.ServiceController[]",".","GraphicsPerfSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"hidserv","System.ServiceProcess.ServiceController[]","False","True","True","Human Interface Device Service","System.ServiceProcess.ServiceController[]",".","hidserv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"hpatchmon","System.ServiceProcess.ServiceController[]","False","False","False","Hotpatch Monitoring Service","System.ServiceProcess.ServiceController[]",".","hpatchmon","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"HvHost","System.ServiceProcess.ServiceController[]","False","False","False","HV Host Service","System.ServiceProcess.ServiceController[]",".","HvHost","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"icssvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Mobile Hotspot Service","System.ServiceProcess.ServiceController[]",".","icssvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"IKEEXT","System.ServiceProcess.ServiceController[]","False","False","False","IKE and AuthIP IPsec Keying Modules","System.ServiceProcess.ServiceController[]",".","IKEEXT","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"ImControllerService","System.ServiceProcess.ServiceController[]","False","True","True","System Interface Foundation Service","System.ServiceProcess.ServiceController[]",".","ImControllerService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"InstallService","System.ServiceProcess.ServiceController[]","False","False","True","Microsoft Store Install Service","System.ServiceProcess.ServiceController[]",".","InstallService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"InventorySvc","System.ServiceProcess.ServiceController[]","False","True","True","Inventory and Compatibility Appraisal service","System.ServiceProcess.ServiceController[]",".","InventorySvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"iphlpsvc","System.ServiceProcess.ServiceController[]","False","False","True","IP Helper","System.ServiceProcess.ServiceController[]",".","iphlpsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"IpxlatCfgSvc","System.ServiceProcess.ServiceController[]","False","False","False","IP Translation Configuration Service","System.ServiceProcess.ServiceController[]",".","IpxlatCfgSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"IsolationSession","System.ServiceProcess.ServiceController[]","False","False","False","IsolationSession","System.ServiceProcess.ServiceController[]",".","IsolationSession","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"IsoSessionCore","System.ServiceProcess.ServiceController[]","False","False","False","IsoSessionCore","System.ServiceProcess.ServiceController[]",".","IsoSessionCore","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"KeyIso","System.ServiceProcess.ServiceController[]","False","False","True","CNG Key Isolation","System.ServiceProcess.ServiceController[]",".","KeyIso","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32ShareProcess","Manual",,
-"KtmRm","System.ServiceProcess.ServiceController[]","False","False","False","KtmRm for Distributed Transaction Coordinator","System.ServiceProcess.ServiceController[]",".","KtmRm","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"LanmanServer","System.ServiceProcess.ServiceController[]","False","False","True","Server","System.ServiceProcess.ServiceController[]",".","LanmanServer","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"LanmanWorkstation","System.ServiceProcess.ServiceController[]","True","False","True","Workstation","System.ServiceProcess.ServiceController[]",".","LanmanWorkstation","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"LenovoFnAndFunctionKeys","System.ServiceProcess.ServiceController[]","False","True","True","Lenovo Fn and function keys service","System.ServiceProcess.ServiceController[]",".","LenovoFnAndFunctionKeys","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"LenovoVantageService","System.ServiceProcess.ServiceController[]","False","True","True","Critical Service for Lenovo Vantage","System.ServiceProcess.ServiceController[]",".","LenovoVantageService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"lfsvc","System.ServiceProcess.ServiceController[]","False","False","False","Geolocation Service","System.ServiceProcess.ServiceController[]",".","lfsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Disabled",,
-"LicenseManager","System.ServiceProcess.ServiceController[]","False","False","True","Windows License Manager Service","System.ServiceProcess.ServiceController[]",".","LicenseManager","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"LITSSVC","System.ServiceProcess.ServiceController[]","False","True","True","Lenovo Notebook ITS Service","System.ServiceProcess.ServiceController[]",".","LITSSVC","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"lltdsvc","System.ServiceProcess.ServiceController[]","False","False","False","Link-Layer Topology Discovery Mapper","System.ServiceProcess.ServiceController[]",".","lltdsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"lmhosts","System.ServiceProcess.ServiceController[]","False","False","True","TCP/IP NetBIOS Helper","System.ServiceProcess.ServiceController[]",".","lmhosts","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"LocalKdc","System.ServiceProcess.ServiceController[]","False","False","False","Kerberos Local Key Distribution Center","System.ServiceProcess.ServiceController[]",".","LocalKdc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"LSM","System.ServiceProcess.ServiceController[]","False","False","False","Local Session Manager","System.ServiceProcess.ServiceController[]",".","LSM","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"LxpSvc","System.ServiceProcess.ServiceController[]","False","False","False","Language Experience Service","System.ServiceProcess.ServiceController[]",".","LxpSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"MapsBroker","System.ServiceProcess.ServiceController[]","False","False","False","Downloaded Maps Manager","System.ServiceProcess.ServiceController[]",".","MapsBroker","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"McmSvc","System.ServiceProcess.ServiceController[]","False","False","False","Mobile Connectivity Management Service","System.ServiceProcess.ServiceController[]",".","McmSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"McpManagementService","System.ServiceProcess.ServiceController[]","False","False","False","McpManagementService","System.ServiceProcess.ServiceController[]",".","McpManagementService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"MDCoreSvc","System.ServiceProcess.ServiceController[]","False","True","True","Microsoft Defender Core Service","System.ServiceProcess.ServiceController[]",".","MDCoreSvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Automatic",,
-"MessagingService_79a47","System.ServiceProcess.ServiceController[]","False","False","False","MessagingService_79a47","System.ServiceProcess.ServiceController[]",".","MessagingService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"MicrosoftEdgeElevationService","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)","System.ServiceProcess.ServiceController[]",".","MicrosoftEdgeElevationService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"midisrv","System.ServiceProcess.ServiceController[]","False","False","False","Windows MIDI Service","System.ServiceProcess.ServiceController[]",".","midisrv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"mpssvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Defender Firewall","System.ServiceProcess.ServiceController[]",".","mpssvc","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"MSDTC","System.ServiceProcess.ServiceController[]","False","False","False","Distributed Transaction Coordinator","System.ServiceProcess.ServiceController[]",".","MSDTC","System.ServiceProcess.ServiceController[]",,"Stopped","Win32OwnProcess","Manual",,
-"MSiSCSI","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft iSCSI Initiator Service","System.ServiceProcess.ServiceController[]",".","MSiSCSI","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"msiserver","System.ServiceProcess.ServiceController[]","False","False","False","Windows Installer","System.ServiceProcess.ServiceController[]",".","msiserver","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"MullvadVPN","System.ServiceProcess.ServiceController[]","False","False","True","Mullvad VPN Service","System.ServiceProcess.ServiceController[]",".","MullvadVPN","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"NaturalAuthentication","System.ServiceProcess.ServiceController[]","False","False","False","Natural Authentication","System.ServiceProcess.ServiceController[]",".","NaturalAuthentication","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"NcaSvc","System.ServiceProcess.ServiceController[]","False","False","False","Network Connectivity Assistant","System.ServiceProcess.ServiceController[]",".","NcaSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"NcbService","System.ServiceProcess.ServiceController[]","False","False","True","Network Connection Broker","System.ServiceProcess.ServiceController[]",".","NcbService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"NcdAutoSetup","System.ServiceProcess.ServiceController[]","False","False","False","Network Connected Devices Auto-Setup","System.ServiceProcess.ServiceController[]",".","NcdAutoSetup","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"Netlogon","System.ServiceProcess.ServiceController[]","False","False","False","Netlogon","System.ServiceProcess.ServiceController[]",".","Netlogon","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"Netman","System.ServiceProcess.ServiceController[]","False","False","False","Network Connections","System.ServiceProcess.ServiceController[]",".","Netman","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"netprofm","System.ServiceProcess.ServiceController[]","False","False","True","Network List Service","System.ServiceProcess.ServiceController[]",".","netprofm","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"NetSetupSvc","System.ServiceProcess.ServiceController[]","False","False","True","Network Setup Service","System.ServiceProcess.ServiceController[]",".","NetSetupSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"NetTcpPortSharing","System.ServiceProcess.ServiceController[]","False","False","False","Net.Tcp Port Sharing Service","System.ServiceProcess.ServiceController[]",".","NetTcpPortSharing","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Disabled",,
-"NgcCtnrSvc","System.ServiceProcess.ServiceController[]","False","False","True","Microsoft Passport Container","System.ServiceProcess.ServiceController[]",".","NgcCtnrSvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Manual",,
-"NgcSvc","System.ServiceProcess.ServiceController[]","False","False","True","Microsoft Passport","System.ServiceProcess.ServiceController[]",".","NgcSvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"NlaSvc","System.ServiceProcess.ServiceController[]","False","False","False","Network Location Awareness","System.ServiceProcess.ServiceController[]",".","NlaSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"NPSMSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","NPSMSvc_79a47","System.ServiceProcess.ServiceController[]",".","NPSMSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Manual",,
-"nsi","System.ServiceProcess.ServiceController[]","False","False","True","Network Store Interface Service","System.ServiceProcess.ServiceController[]",".","nsi","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"OneDrive Updater Service","System.ServiceProcess.ServiceController[]","False","False","False","OneDrive Updater Service","System.ServiceProcess.ServiceController[]",".","OneDrive Updater Service","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"OneSyncSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","OneSyncSvc_79a47","System.ServiceProcess.ServiceController[]",".","OneSyncSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"P9RdrService_79a47","System.ServiceProcess.ServiceController[]","False","False","False","P9RdrService_79a47","System.ServiceProcess.ServiceController[]",".","P9RdrService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"PcaSvc","System.ServiceProcess.ServiceController[]","False","True","True","Program Compatibility Assistant Service","System.ServiceProcess.ServiceController[]",".","PcaSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"PenService_79a47","System.ServiceProcess.ServiceController[]","False","False","False","PenService_79a47","System.ServiceProcess.ServiceController[]",".","PenService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","224","Manual",,
-"PerfHost","System.ServiceProcess.ServiceController[]","False","False","False","Performance Counter DLL Host","System.ServiceProcess.ServiceController[]",".","PerfHost","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"PhoneSvc","System.ServiceProcess.ServiceController[]","False","False","True","Phone Service","System.ServiceProcess.ServiceController[]",".","PhoneSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"PimIndexMaintenanceSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","PimIndexMaintenanceSvc_79a47","System.ServiceProcess.ServiceController[]",".","PimIndexMaintenanceSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","224","Manual",,
-"pla","System.ServiceProcess.ServiceController[]","False","False","False","Performance Logs & Alerts","System.ServiceProcess.ServiceController[]",".","pla","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"PlugPlay","System.ServiceProcess.ServiceController[]","False","True","True","Plug and Play","System.ServiceProcess.ServiceController[]",".","PlugPlay","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32ShareProcess","Manual",,
-"PlutonQcService","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Pluton QC Service","System.ServiceProcess.ServiceController[]",".","PlutonQcService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"PolicyAgent","System.ServiceProcess.ServiceController[]","False","False","False","IPsec Policy Agent","System.ServiceProcess.ServiceController[]",".","PolicyAgent","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"Power","System.ServiceProcess.ServiceController[]","False","False","False","Power","System.ServiceProcess.ServiceController[]",".","Power","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32ShareProcess","Automatic",,
-"PrintDeviceConfigurationService","System.ServiceProcess.ServiceController[]","False","False","False","Print Device Configuration Service","System.ServiceProcess.ServiceController[]",".","PrintDeviceConfigurationService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"PrintNotify","System.ServiceProcess.ServiceController[]","False","False","False","Printer Extensions and Notifications","System.ServiceProcess.ServiceController[]",".","PrintNotify","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess, InteractiveProcess","Manual",,
-"PrintScanBrokerService","System.ServiceProcess.ServiceController[]","False","False","False","PrintScanBrokerService","System.ServiceProcess.ServiceController[]",".","PrintScanBrokerService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"PrintWorkflowUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","False","PrintWorkflowUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","PrintWorkflowUserSvc_79a47","System.ServiceProcess.ServiceController[]",,"Stopped","224","Manual",,
-"ProfSvc","System.ServiceProcess.ServiceController[]","False","True","True","User Profile Service","System.ServiceProcess.ServiceController[]",".","ProfSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"PushToInstall","System.ServiceProcess.ServiceController[]","False","False","False","Windows PushToInstall Service","System.ServiceProcess.ServiceController[]",".","PushToInstall","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"QWAVE","System.ServiceProcess.ServiceController[]","False","False","False","Quality Windows Audio Video Experience","System.ServiceProcess.ServiceController[]",".","QWAVE","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"RasAuto","System.ServiceProcess.ServiceController[]","False","False","False","Remote Access Auto Connection Manager","System.ServiceProcess.ServiceController[]",".","RasAuto","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"RasMan","System.ServiceProcess.ServiceController[]","False","True","True","Remote Access Connection Manager","System.ServiceProcess.ServiceController[]",".","RasMan","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32ShareProcess","Manual",,
-"refsdedupsvc","System.ServiceProcess.ServiceController[]","False","False","False","ReFS Dedup Service","System.ServiceProcess.ServiceController[]",".","refsdedupsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"RemoteAccess","System.ServiceProcess.ServiceController[]","False","False","False","Routing and Remote Access","System.ServiceProcess.ServiceController[]",".","RemoteAccess","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Disabled",,
-"RemoteRegistry","System.ServiceProcess.ServiceController[]","False","False","False","Remote Registry","System.ServiceProcess.ServiceController[]",".","RemoteRegistry","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Disabled",,
-"RetailDemo","System.ServiceProcess.ServiceController[]","False","False","False","Retail Demo Service","System.ServiceProcess.ServiceController[]",".","RetailDemo","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"RmSvc","System.ServiceProcess.ServiceController[]","False","False","True","Radio Management Service","System.ServiceProcess.ServiceController[]",".","RmSvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"RpcEptMapper","System.ServiceProcess.ServiceController[]","False","False","False","RPC Endpoint Mapper","System.ServiceProcess.ServiceController[]",".","RpcEptMapper","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"RpcLocator","System.ServiceProcess.ServiceController[]","False","False","True","Remote Procedure Call (RPC) Locator","System.ServiceProcess.ServiceController[]",".","RpcLocator","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"RpcSs","System.ServiceProcess.ServiceController[]","False","False","False","Remote Procedure Call (RPC)","System.ServiceProcess.ServiceController[]",".","RpcSs","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"RtkAudioUniversalService","System.ServiceProcess.ServiceController[]","False","True","True","Realtek Audio Universal Service","System.ServiceProcess.ServiceController[]",".","RtkAudioUniversalService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"SamSs","System.ServiceProcess.ServiceController[]","False","False","False","Security Accounts Manager","System.ServiceProcess.ServiceController[]",".","SamSs","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32ShareProcess","Automatic",,
-"SCardSvr","System.ServiceProcess.ServiceController[]","False","False","False","Smart Card","System.ServiceProcess.ServiceController[]",".","SCardSvr","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"ScDeviceEnum","System.ServiceProcess.ServiceController[]","False","False","False","Smart Card Device Enumeration Service","System.ServiceProcess.ServiceController[]",".","ScDeviceEnum","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"Schedule","System.ServiceProcess.ServiceController[]","False","True","True","Task Scheduler","System.ServiceProcess.ServiceController[]",".","Schedule","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"SCPolicySvc","System.ServiceProcess.ServiceController[]","False","False","False","Smart Card Removal Policy","System.ServiceProcess.ServiceController[]",".","SCPolicySvc","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"SDRSVC","System.ServiceProcess.ServiceController[]","False","False","False","Windows Backup","System.ServiceProcess.ServiceController[]",".","SDRSVC","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"seclogon","System.ServiceProcess.ServiceController[]","False","False","False","Secondary Logon","System.ServiceProcess.ServiceController[]",".","seclogon","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"SecurityHealthService","System.ServiceProcess.ServiceController[]","False","False","False","Windows Security Service","System.ServiceProcess.ServiceController[]",".","SecurityHealthService","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Manual",,
-"SEMgrSvc","System.ServiceProcess.ServiceController[]","False","False","False","Payments and NFC/SE Manager","System.ServiceProcess.ServiceController[]",".","SEMgrSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"SENS","System.ServiceProcess.ServiceController[]","False","False","True","System Event Notification Service","System.ServiceProcess.ServiceController[]",".","SENS","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"SensorDataService","System.ServiceProcess.ServiceController[]","False","False","False","Sensor Data Service","System.ServiceProcess.ServiceController[]",".","SensorDataService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"SensorService","System.ServiceProcess.ServiceController[]","False","False","True","Sensor Service","System.ServiceProcess.ServiceController[]",".","SensorService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"SensrSvc","System.ServiceProcess.ServiceController[]","False","False","False","Sensor Monitoring Service","System.ServiceProcess.ServiceController[]",".","SensrSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"SessionEnv","System.ServiceProcess.ServiceController[]","False","False","False","Remote Desktop Configuration","System.ServiceProcess.ServiceController[]",".","SessionEnv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"SharedAccess","System.ServiceProcess.ServiceController[]","False","False","False","Internet Connection Sharing (ICS)","System.ServiceProcess.ServiceController[]",".","SharedAccess","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"ShellHWDetection","System.ServiceProcess.ServiceController[]","False","False","True","Shell Hardware Detection","System.ServiceProcess.ServiceController[]",".","ShellHWDetection","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"shpamsvc","System.ServiceProcess.ServiceController[]","False","False","False","Shared PC Account Manager","System.ServiceProcess.ServiceController[]",".","shpamsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Disabled",,
-"smphost","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Storage Spaces SMP","System.ServiceProcess.ServiceController[]",".","smphost","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"SmsRouter","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Windows SMS Router Service.","System.ServiceProcess.ServiceController[]",".","SmsRouter","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"SNMPTrap","System.ServiceProcess.ServiceController[]","False","False","False","SNMP Trap","System.ServiceProcess.ServiceController[]",".","SNMPTrap","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"Spooler","System.ServiceProcess.ServiceController[]","False","False","True","Print Spooler","System.ServiceProcess.ServiceController[]",".","Spooler","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, InteractiveProcess","Automatic",,
-"sppsvc","System.ServiceProcess.ServiceController[]","False","False","False","Software Protection","System.ServiceProcess.ServiceController[]",".","sppsvc","System.ServiceProcess.ServiceController[]",,"Stopped","Win32OwnProcess","Automatic",,
-"SQLWriter","System.ServiceProcess.ServiceController[]","False","True","True","SQL Server VSS Writer","System.ServiceProcess.ServiceController[]",".","SQLWriter","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"SSDPSRV","System.ServiceProcess.ServiceController[]","False","True","True","SSDP Discovery","System.ServiceProcess.ServiceController[]",".","SSDPSRV","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"ssh-agent","System.ServiceProcess.ServiceController[]","False","False","False","OpenSSH Authentication Agent","System.ServiceProcess.ServiceController[]",".","ssh-agent","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Disabled",,
-"SstpSvc","System.ServiceProcess.ServiceController[]","False","True","True","Secure Socket Tunneling Protocol Service","System.ServiceProcess.ServiceController[]",".","SstpSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"StateRepository","System.ServiceProcess.ServiceController[]","False","True","True","State Repository Service","System.ServiceProcess.ServiceController[]",".","StateRepository","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"StiSvc","System.ServiceProcess.ServiceController[]","True","True","True","Windows Image Acquisition (WIA)","System.ServiceProcess.ServiceController[]",".","StiSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"StorSvc","System.ServiceProcess.ServiceController[]","False","False","True","Storage Service","System.ServiceProcess.ServiceController[]",".","StorSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"svsvc","System.ServiceProcess.ServiceController[]","False","False","False","Spot Verifier","System.ServiceProcess.ServiceController[]",".","svsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"swprv","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Software Shadow Copy Provider","System.ServiceProcess.ServiceController[]",".","swprv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"SysMain","System.ServiceProcess.ServiceController[]","False","True","True","SysMain","System.ServiceProcess.ServiceController[]",".","SysMain","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"SystemEventsBroker","System.ServiceProcess.ServiceController[]","False","False","True","System Events Broker","System.ServiceProcess.ServiceController[]",".","SystemEventsBroker","System.ServiceProcess.ServiceController[]",,"Running","Win32ShareProcess","Automatic",,
-"TapiSrv","System.ServiceProcess.ServiceController[]","False","False","False","Telephony","System.ServiceProcess.ServiceController[]",".","TapiSrv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"TermService","System.ServiceProcess.ServiceController[]","False","False","False","Remote Desktop Services","System.ServiceProcess.ServiceController[]",".","TermService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"TextInputManagementService","System.ServiceProcess.ServiceController[]","False","False","False","Text Input Management Service","System.ServiceProcess.ServiceController[]",".","TextInputManagementService","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"Themes","System.ServiceProcess.ServiceController[]","False","False","True","Themes","System.ServiceProcess.ServiceController[]",".","Themes","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"TieringEngineService","System.ServiceProcess.ServiceController[]","False","False","False","Storage Tiers Management","System.ServiceProcess.ServiceController[]",".","TieringEngineService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"TimeBrokerSvc","System.ServiceProcess.ServiceController[]","False","False","True","Time Broker","System.ServiceProcess.ServiceController[]",".","TimeBrokerSvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"TokenBroker","System.ServiceProcess.ServiceController[]","False","False","True","Web Account Manager","System.ServiceProcess.ServiceController[]",".","TokenBroker","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"TrkWks","System.ServiceProcess.ServiceController[]","False","True","True","Distributed Link Tracking Client","System.ServiceProcess.ServiceController[]",".","TrkWks","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"TroubleshootingSvc","System.ServiceProcess.ServiceController[]","False","False","False","Recommended Troubleshooting Service","System.ServiceProcess.ServiceController[]",".","TroubleshootingSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"TrustedInstaller","System.ServiceProcess.ServiceController[]","False","False","False","Windows Modules Installer","System.ServiceProcess.ServiceController[]",".","TrustedInstaller","System.ServiceProcess.ServiceController[]",,"Stopped","Win32OwnProcess","Automatic",,
-"tzautoupdate","System.ServiceProcess.ServiceController[]","False","False","False","Auto Time Zone Updater","System.ServiceProcess.ServiceController[]",".","tzautoupdate","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Disabled",,
-"UDCService","System.ServiceProcess.ServiceController[]","False","True","True","Universal Device Client Service","System.ServiceProcess.ServiceController[]",".","UDCService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"UdkUserSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","UdkUserSvc_79a47","System.ServiceProcess.ServiceController[]",".","UdkUserSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Manual",,
-"UmRdpService","System.ServiceProcess.ServiceController[]","False","False","False","Remote Desktop Services UserMode Port Redirector","System.ServiceProcess.ServiceController[]",".","UmRdpService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"UnistoreSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","UnistoreSvc_79a47","System.ServiceProcess.ServiceController[]",".","UnistoreSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","224","Manual",,
-"upnphost","System.ServiceProcess.ServiceController[]","False","False","False","UPnP Device Host","System.ServiceProcess.ServiceController[]",".","upnphost","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"UserDataSvc_79a47","System.ServiceProcess.ServiceController[]","False","False","True","UserDataSvc_79a47","System.ServiceProcess.ServiceController[]",".","UserDataSvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","224","Manual",,
-"UserManager","System.ServiceProcess.ServiceController[]","False","False","True","User Manager","System.ServiceProcess.ServiceController[]",".","UserManager","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"UsoSvc","System.ServiceProcess.ServiceController[]","False","True","True","Update Orchestrator Service","System.ServiceProcess.ServiceController[]",".","UsoSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"VaultSvc","System.ServiceProcess.ServiceController[]","False","True","True","Credential Manager","System.ServiceProcess.ServiceController[]",".","VaultSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32ShareProcess","Manual",,
-"VBoxSDS","System.ServiceProcess.ServiceController[]","False","False","True","VirtualBox system service","System.ServiceProcess.ServiceController[]",".","VBoxSDS","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"vds","System.ServiceProcess.ServiceController[]","False","False","False","Virtual Disk","System.ServiceProcess.ServiceController[]",".","vds","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"vmicguestinterface","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Guest Service Interface","System.ServiceProcess.ServiceController[]",".","vmicguestinterface","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmicheartbeat","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Heartbeat Service","System.ServiceProcess.ServiceController[]",".","vmicheartbeat","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmickvpexchange","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Data Exchange Service","System.ServiceProcess.ServiceController[]",".","vmickvpexchange","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmicrdv","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Remote Desktop Virtualization Service","System.ServiceProcess.ServiceController[]",".","vmicrdv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmicshutdown","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Guest Shutdown Service","System.ServiceProcess.ServiceController[]",".","vmicshutdown","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmictimesync","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Time Synchronization Service","System.ServiceProcess.ServiceController[]",".","vmictimesync","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmicvmsession","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V PowerShell Direct Service","System.ServiceProcess.ServiceController[]",".","vmicvmsession","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"vmicvss","System.ServiceProcess.ServiceController[]","False","False","False","Hyper-V Volume Shadow Copy Requestor","System.ServiceProcess.ServiceController[]",".","vmicvss","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"VSInstallerElevationService","System.ServiceProcess.ServiceController[]","False","False","False","Visual Studio Installer Elevation Service","System.ServiceProcess.ServiceController[]",".","VSInstallerElevationService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"VSS","System.ServiceProcess.ServiceController[]","False","False","False","Volume Shadow Copy","System.ServiceProcess.ServiceController[]",".","VSS","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"W32Time","System.ServiceProcess.ServiceController[]","False","True","True","Windows Time","System.ServiceProcess.ServiceController[]",".","W32Time","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"WaaSMedicSvc","System.ServiceProcess.ServiceController[]","False","False","False","WaaSMedicSvc","System.ServiceProcess.ServiceController[]",".","WaaSMedicSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"WalletService","System.ServiceProcess.ServiceController[]","False","False","False","WalletService","System.ServiceProcess.ServiceController[]",".","WalletService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WarpJITSvc","System.ServiceProcess.ServiceController[]","False","False","False","Warp JIT Service","System.ServiceProcess.ServiceController[]",".","WarpJITSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"wbengine","System.ServiceProcess.ServiceController[]","False","False","False","Block Level Backup Engine Service","System.ServiceProcess.ServiceController[]",".","wbengine","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"WbioSrvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Biometric Service","System.ServiceProcess.ServiceController[]",".","WbioSrvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"Wcmsvc","System.ServiceProcess.ServiceController[]","False","True","True","Windows Connection Manager","System.ServiceProcess.ServiceController[]",".","Wcmsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"wcncsvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Connect Now - Config Registrar","System.ServiceProcess.ServiceController[]",".","wcncsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WdiServiceHost","System.ServiceProcess.ServiceController[]","False","False","False","Diagnostic Service Host","System.ServiceProcess.ServiceController[]",".","WdiServiceHost","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"WdiSystemHost","System.ServiceProcess.ServiceController[]","False","True","True","Diagnostic System Host","System.ServiceProcess.ServiceController[]",".","WdiSystemHost","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"WdNisSvc","System.ServiceProcess.ServiceController[]","False","False","True","Microsoft Defender Antivirus Network Inspection Service","System.ServiceProcess.ServiceController[]",".","WdNisSvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Manual",,
-"WebClient","System.ServiceProcess.ServiceController[]","False","False","False","WebClient","System.ServiceProcess.ServiceController[]",".","WebClient","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"webthreatdefsvc","System.ServiceProcess.ServiceController[]","True","True","True","Web Threat Defense Service","System.ServiceProcess.ServiceController[]",".","webthreatdefsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Manual",,
-"webthreatdefusersvc_79a47","System.ServiceProcess.ServiceController[]","True","True","True","webthreatdefusersvc_79a47","System.ServiceProcess.ServiceController[]",".","webthreatdefusersvc_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Automatic",,
-"Wecsvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Event Collector","System.ServiceProcess.ServiceController[]",".","Wecsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WEPHOSTSVC","System.ServiceProcess.ServiceController[]","False","False","False","Windows Encryption Provider Host Service","System.ServiceProcess.ServiceController[]",".","WEPHOSTSVC","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"wercplsupport","System.ServiceProcess.ServiceController[]","False","False","False","Problem Reports Control Panel Support","System.ServiceProcess.ServiceController[]",".","wercplsupport","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WerSvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Error Reporting Service","System.ServiceProcess.ServiceController[]",".","WerSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Disabled",,
-"WFDSConMgrSvc","System.ServiceProcess.ServiceController[]","False","False","False","Wi-Fi Direct Services Connection Manager Service","System.ServiceProcess.ServiceController[]",".","WFDSConMgrSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"whesvc","System.ServiceProcess.ServiceController[]","False","False","True","Windows Health and Optimized Experiences","System.ServiceProcess.ServiceController[]",".","whesvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"WiaRpc","System.ServiceProcess.ServiceController[]","False","False","False","Still Image Acquisition Events","System.ServiceProcess.ServiceController[]",".","WiaRpc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WinDefend","System.ServiceProcess.ServiceController[]","False","True","True","Microsoft Defender Antivirus Service","System.ServiceProcess.ServiceController[]",".","WinDefend","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Automatic",,
-"WinHttpAutoProxySvc","System.ServiceProcess.ServiceController[]","False","True","False","WinHTTP Web Proxy Auto-Discovery Service","System.ServiceProcess.ServiceController[]",".","WinHttpAutoProxySvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess","Manual",,
-"Winmgmt","System.ServiceProcess.ServiceController[]","True","True","True","Windows Management Instrumentation","System.ServiceProcess.ServiceController[]",".","Winmgmt","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"WinRM","System.ServiceProcess.ServiceController[]","False","False","False","Windows Remote Management (WS-Management)","System.ServiceProcess.ServiceController[]",".","WinRM","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"wisvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Insider Service","System.ServiceProcess.ServiceController[]",".","wisvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"WlanSvc","System.ServiceProcess.ServiceController[]","False","True","True","WLAN AutoConfig","System.ServiceProcess.ServiceController[]",".","WlanSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"wlidsvc","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Account Sign-in Assistant","System.ServiceProcess.ServiceController[]",".","wlidsvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"wlpasvc","System.ServiceProcess.ServiceController[]","False","False","False","Local Profile Assistant Service","System.ServiceProcess.ServiceController[]",".","wlpasvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WManSvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Management Service","System.ServiceProcess.ServiceController[]",".","WManSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"wmiApSrv","System.ServiceProcess.ServiceController[]","False","False","True","WMI Performance Adapter","System.ServiceProcess.ServiceController[]",".","wmiApSrv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Manual",,
-"WMPNetworkSvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Media Player Network Sharing Service","System.ServiceProcess.ServiceController[]",".","WMPNetworkSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"workfolderssvc","System.ServiceProcess.ServiceController[]","False","False","False","Work Folders","System.ServiceProcess.ServiceController[]",".","workfolderssvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"WpcMonSvc","System.ServiceProcess.ServiceController[]","False","False","False","Parental Controls","System.ServiceProcess.ServiceController[]",".","WpcMonSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess","Manual",,
-"WPDBusEnum","System.ServiceProcess.ServiceController[]","False","False","False","Portable Device Enumerator Service","System.ServiceProcess.ServiceController[]",".","WPDBusEnum","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"WpnService","System.ServiceProcess.ServiceController[]","False","False","True","Windows Push Notifications System Service","System.ServiceProcess.ServiceController[]",".","WpnService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"WpnUserService_79a47","System.ServiceProcess.ServiceController[]","False","False","True","WpnUserService_79a47","System.ServiceProcess.ServiceController[]",".","WpnUserService_79a47","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","240","Automatic",,
-"WSAIFabricSvc","System.ServiceProcess.ServiceController[]","False","False","True","Windows AI Components Host","System.ServiceProcess.ServiceController[]",".","WSAIFabricSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"wscsvc","System.ServiceProcess.ServiceController[]","False","True","True","Security Center","System.ServiceProcess.ServiceController[]",".","wscsvc","System.ServiceProcess.ServiceController[]",,"Running","Win32OwnProcess, Win32ShareProcess","Automatic",,
-"WSearch","System.ServiceProcess.ServiceController[]","False","True","True","Windows Search","System.ServiceProcess.ServiceController[]",".","WSearch","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
-"wuappupsvc","System.ServiceProcess.ServiceController[]","False","False","False","Windows Update Automatic App Updater","System.ServiceProcess.ServiceController[]",".","wuappupsvc","System.ServiceProcess.ServiceController[]",,"Stopped","Win32ShareProcess","Manual",,
-"wuauserv","System.ServiceProcess.ServiceController[]","False","False","False","Windows Update","System.ServiceProcess.ServiceController[]",".","wuauserv","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"wuqisvc","System.ServiceProcess.ServiceController[]","False","False","False","Microsoft Usage and Quality Insights","System.ServiceProcess.ServiceController[]",".","wuqisvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"WwanSvc","System.ServiceProcess.ServiceController[]","False","False","False","WWAN AutoConfig","System.ServiceProcess.ServiceController[]",".","WwanSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"XblAuthManager","System.ServiceProcess.ServiceController[]","False","False","False","Xbox Live Auth Manager","System.ServiceProcess.ServiceController[]",".","XblAuthManager","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32OwnProcess, Win32ShareProcess","Manual",,
-"XblGameSave","System.ServiceProcess.ServiceController[]","False","False","False","Xbox Live Game Save","System.ServiceProcess.ServiceController[]",".","XblGameSave","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"XboxGipSvc","System.ServiceProcess.ServiceController[]","False","False","False","Xbox Accessory Management Service","System.ServiceProcess.ServiceController[]",".","XboxGipSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"XboxNetApiSvc","System.ServiceProcess.ServiceController[]","False","False","False","Xbox Live Networking Service","System.ServiceProcess.ServiceController[]",".","XboxNetApiSvc","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Stopped","Win32ShareProcess","Manual",,
-"XboxService","System.ServiceProcess.ServiceController[]","False","False","True","XBOX Input Service","System.ServiceProcess.ServiceController[]",".","XboxService","System.ServiceProcess.ServiceController[]","SafeServiceHandle","Running","Win32OwnProcess","Automatic",,
+"Name","DisplayName","Status","StartType","CanStop"
+"AxInstSV","ActiveX Installer (AxInstSV)","Stopped","Manual","False"
+"AarSvc_d9437","Agent Activation Runtime_d9437","Stopped","Manual","False"
+"ADPSvc","Aggregated Data Platform Service","Stopped","Manual","False"
+"AMD Crash Defender Service","AMD Crash Defender Service","Running","Automatic","True"
+"AMD External Events Utility","AMD External Events Utility","Running","Automatic","True"
+"AUEPLauncher","AMD User Experience Program Data Uploader","Running","Automatic","True"
+"AppReadiness","App Readiness","Stopped","Manual","False"
+"AppIDSvc","Application Identity","Stopped","Manual","False"
+"Appinfo","Application Information","Running","Manual","True"
+"ALG","Application Layer Gateway Service","Stopped","Manual","False"
+"AppXSvc","AppX Deployment Service (AppXSVC)","Running","Automatic","True"
+"tzautoupdate","Auto Time Zone Updater","Stopped","Disabled","False"
+"AdskLicensingService","Autodesk Desktop Licensing Service","Running","Automatic","True"
+"BthAvctpSvc","AVCTP service","Running","Manual","True"
+"BITS","Background Intelligent Transfer Service","Running","Automatic","True"
+"BrokerInfrastructure","Background Tasks Infrastructure Service","Running","Automatic","False"
+"BFE","Base Filtering Engine","Running","Automatic","True"
+"BDESVC","BitLocker Drive Encryption Service","Running","Manual","True"
+"wbengine","Block Level Backup Engine Service","Stopped","Manual","False"
+"BTAGService","Bluetooth Audio Gateway Service","Running","Manual","True"
+"bthserv","Bluetooth Support Service","Running","Manual","True"
+"BluetoothUserService_d9437","Bluetooth User Support Service_d9437","Running","Manual","True"
+"BraveElevationService","Brave Elevation Service (BraveElevationService)","Stopped","Manual","False"
+"brave","Brave Update Service (brave)","Stopped","Automatic","False"
+"bravem","Brave Update Service (bravem)","Stopped","Manual","False"
+"camsvc","Capability Access Manager Service","Running","Automatic","True"
+"CaptureService_d9437","CaptureService_d9437","Stopped","Manual","False"
+"autotimesvc","Cellular Time","Stopped","Manual","False"
+"CertPropSvc","Certificate Propagation","Stopped","Manual","False"
+"ClipSVC","Client License Service (ClipSVC)","Stopped","Manual","False"
+"cbdhsvc_d9437","Clipboard User Service_d9437","Running","Automatic","True"
+"CloudBackupRestoreSvc_d9437","Cloud Backup and Restore Service_d9437","Stopped","Manual","False"
+"KeyIso","CNG Key Isolation","Running","Manual","True"
+"EventSystem","COM+ Event System","Running","Automatic","True"
+"COMSysApp","COM+ System Application","Stopped","Manual","False"
+"CDPSvc","Connected Devices Platform Service","Running","Automatic","True"
+"CDPUserSvc_d9437","Connected Devices Platform User Service_d9437","Running","Automatic","True"
+"DiagTrack","Connected User Experiences and Telemetry","Stopped","Disabled","False"
+"ConsentUxUserSvc_d9437","ConsentUX User Service_d9437","Stopped","Manual","False"
+"PimIndexMaintenanceSvc_d9437","Contact Data_d9437","Running","Manual","True"
+"CoreMessagingRegistrar","CoreMessaging","Running","Automatic","False"
+"VaultSvc","Credential Manager","Running","Manual","True"
+"CredentialEnrollmentManagerUserSvc_d9437","CredentialEnrollmentManagerUserSvc_d9437","Stopped","Manual","False"
+"LenovoVantageService","Critical Service for Lenovo Vantage","Running","Automatic","True"
+"CryptSvc","Cryptographic Services","Running","Automatic","True"
+"DsSvc","Data Sharing Service","Running","Manual","True"
+"DusmSvc","Data Usage","Running","Automatic","True"
+"DcomLaunch","DCOM Server Process Launcher","Running","Automatic","False"
+"dcsvc","Declared Configuration(DC) service","Stopped","Manual","False"
+"DoSvc","Delivery Optimization","Running","Manual","True"
+"DeviceAssociationService","Device Association Service","Running","Manual","True"
+"DeviceInstall","Device Install Service","Running","Manual","True"
+"DmEnrollmentSvc","Device Management Enrollment Service","Stopped","Manual","False"
+"dmwappushservice","Device Management Wireless Application Protocol (WAP) Push message Routing Service","Stopped","Manual","False"
+"DsmSvc","Device Setup Manager","Stopped","Manual","False"
+"DeviceAssociationBrokerSvc_d9437","DeviceAssociationBroker_d9437","Stopped","Manual","False"
+"DevicePickerUserSvc_d9437","DevicePicker_d9437","Stopped","Manual","False"
+"DevicesFlowUserSvc_d9437","DevicesFlow_d9437","Running","Manual","True"
+"DevQueryBroker","DevQuery Background Discovery Broker","Stopped","Manual","False"
+"Dhcp","DHCP Client","Running","Automatic","True"
+"diagsvc","Diagnostic Execution Service","Stopped","Manual","False"
+"DPS","Diagnostic Policy Service","Running","Automatic","True"
+"WdiServiceHost","Diagnostic Service Host","Stopped","Manual","False"
+"WdiSystemHost","Diagnostic System Host","Running","Manual","True"
+"DisplayEnhancementService","Display Enhancement Service","Running","Manual","True"
+"DispBrokerDesktopSvc","Display Policy Service","Running","Automatic","True"
+"TrkWks","Distributed Link Tracking Client","Running","Automatic","True"
+"MSDTC","Distributed Transaction Coordinator","Stopped","Manual","False"
+"Dnscache","DNS Client","Running","Automatic","False"
+"DolbyDAXAPI","Dolby DAX API Service","Running","Automatic","True"
+"MapsBroker","Downloaded Maps Manager","Stopped","Manual","False"
+"ElanIapService","Elan Fw Update Service","Running","Automatic","True"
+"ELANFPService","ELAN Service","Running","Automatic","True"
+"ElevocService","Elevoc Control Service","Running","Automatic","True"
+"embeddedmode","Embedded Mode","Stopped","Manual","False"
+"EFS","Encrypting File System (EFS)","Stopped","Manual","False"
+"EntAppSvc","Enterprise App Management Service","Stopped","Manual","False"
+"EapHost","Extensible Authentication Protocol","Stopped","Manual","False"
+"fhsvc","File History Service","Stopped","Manual","False"
+"FileSyncHelper","FileSyncHelper","Stopped","Manual","False"
+"FlexNet Licensing Service 64","FlexNet Licensing Service 64","Running","Automatic","True"
+"fdPHost","Function Discovery Provider Host","Stopped","Manual","False"
+"FDResPub","Function Discovery Resource Publication","Stopped","Manual","False"
+"BcastDVRUserService_d9437","GameDVR and Broadcast User Service_d9437","Stopped","Manual","False"
+"GameInputRedistService","GameInput Redist Service","Running","Automatic","True"
+"GameInputSvc","GameInput Service","Stopped","Manual","False"
+"GamingServices","Gaming Services","Running","Automatic","True"
+"GamingServicesNet","Gaming Services","Running","Automatic","True"
+"lfsvc","Geolocation Service","Stopped","Disabled","False"
+"GoogleChromeElevationService","Google Chrome Elevation Service (GoogleChromeElevationService)","Stopped","Manual","False"
+"GoogleUpdaterInternalService160.0.8193.0","Google Updater Internal Service (GoogleUpdaterInternalService160.0.8193.0)","Stopped","Automatic","False"
+"GoogleUpdaterService160.0.8193.0","Google Updater Service (GoogleUpdaterService160.0.8193.0)","Stopped","Automatic","False"
+"GraphicsPerfSvc","GraphicsPerfSvc","Stopped","Manual","False"
+"gpsvc","Group Policy Client","Running","Automatic","True"
+"hpatchmon","Hotpatch Monitoring Service","Stopped","Manual","False"
+"hidserv","Human Interface Device Service","Running","Manual","True"
+"HvHost","HV Host Service","Stopped","Manual","False"
+"vmickvpexchange","Hyper-V Data Exchange Service","Stopped","Manual","False"
+"vmicguestinterface","Hyper-V Guest Service Interface","Stopped","Manual","False"
+"vmicshutdown","Hyper-V Guest Shutdown Service","Stopped","Manual","False"
+"vmicheartbeat","Hyper-V Heartbeat Service","Stopped","Manual","False"
+"vmicvmsession","Hyper-V PowerShell Direct Service","Stopped","Manual","False"
+"vmicrdv","Hyper-V Remote Desktop Virtualization Service","Stopped","Manual","False"
+"vmictimesync","Hyper-V Time Synchronization Service","Stopped","Manual","False"
+"vmicvss","Hyper-V Volume Shadow Copy Requestor","Stopped","Manual","False"
+"IKEEXT","IKE and AuthIP IPsec Keying Modules","Stopped","Manual","False"
+"SharedAccess","Internet Connection Sharing (ICS)","Stopped","Manual","False"
+"InventorySvc","Inventory and Compatibility Appraisal service","Running","Automatic","True"
+"iphlpsvc","IP Helper","Running","Automatic","True"
+"IpxlatCfgSvc","IP Translation Configuration Service","Stopped","Manual","False"
+"PolicyAgent","IPsec Policy Agent","Stopped","Manual","False"
+"IsolationSession","IsolationSession","Stopped","Manual","False"
+"IsoSessionCore","IsoSessionCore","Stopped","Manual","False"
+"LocalKdc","Kerberos Local Key Distribution Center","Stopped","Manual","False"
+"KtmRm","KtmRm for Distributed Transaction Coordinator","Stopped","Manual","False"
+"LxpSvc","Language Experience Service","Stopped","Manual","False"
+"LenovoFnAndFunctionKeys","Lenovo Fn and function keys service","Running","Automatic","True"
+"LITSSVC","Lenovo Notebook ITS Service","Running","Automatic","True"
+"lltdsvc","Link-Layer Topology Discovery Mapper","Stopped","Manual","False"
+"wlpasvc","Local Profile Assistant Service","Stopped","Manual","False"
+"LSM","Local Session Manager","Running","Automatic","False"
+"McpManagementService","McpManagementService","Stopped","Manual","False"
+"MessagingService_d9437","MessagingService_d9437","Stopped","Manual","False"
+"wlidsvc","Microsoft Account Sign-in Assistant","Stopped","Manual","False"
+"WdNisSvc","Microsoft Defender Antivirus Network Inspection Service","Running","Manual","True"
+"WinDefend","Microsoft Defender Antivirus Service","Running","Automatic","False"
+"MDCoreSvc","Microsoft Defender Core Service","Running","Automatic","True"
+"MicrosoftEdgeElevationService","Microsoft Edge Elevation Service (MicrosoftEdgeElevationService)","Stopped","Manual","False"
+"edgeupdate","Microsoft Edge Update Service (edgeupdate)","Stopped","Automatic","False"
+"edgeupdatem","Microsoft Edge Update Service (edgeupdatem)","Stopped","Manual","False"
+"MSiSCSI","Microsoft iSCSI Initiator Service","Stopped","Manual","False"
+"ClickToRunSvc","Microsoft Office Click-to-Run Service","Running","Automatic","True"
+"NgcSvc","Microsoft Passport","Running","Manual","True"
+"NgcCtnrSvc","Microsoft Passport Container","Running","Manual","True"
+"PlutonQcService","Microsoft Pluton QC Service","Stopped","Manual","False"
+"swprv","Microsoft Software Shadow Copy Provider","Stopped","Manual","False"
+"smphost","Microsoft Storage Spaces SMP","Stopped","Manual","False"
+"InstallService","Microsoft Store Install Service","Running","Manual","True"
+"wuqisvc","Microsoft Usage and Quality Insights","Stopped","Manual","False"
+"SmsRouter","Microsoft Windows SMS Router Service.","Stopped","Manual","False"
+"McmSvc","Mobile Connectivity Management Service","Stopped","Manual","False"
+"MullvadVPN","Mullvad VPN Service","Running","Automatic","True"
+"NaturalAuthentication","Natural Authentication","Stopped","Manual","False"
+"NetTcpPortSharing","Net.Tcp Port Sharing Service","Stopped","Disabled","False"
+"Netlogon","Netlogon","Stopped","Manual","False"
+"NcdAutoSetup","Network Connected Devices Auto-Setup","Stopped","Manual","False"
+"NcbService","Network Connection Broker","Running","Manual","True"
+"Netman","Network Connections","Stopped","Manual","False"
+"NcaSvc","Network Connectivity Assistant","Stopped","Manual","False"
+"netprofm","Network List Service","Running","Manual","True"
+"NlaSvc","Network Location Awareness","Stopped","Manual","False"
+"NetSetupSvc","Network Setup Service","Stopped","Manual","False"
+"nsi","Network Store Interface Service","Running","Automatic","True"
+"NPSMSvc_d9437","Now Playing Session Manager Service_d9437","Running","Manual","True"
+"OneDrive Updater Service","OneDrive Updater Service","Stopped","Manual","False"
+"ssh-agent","OpenSSH Authentication Agent","Stopped","Disabled","False"
+"defragsvc","Optimize drives","Stopped","Manual","False"
+"P9RdrService_d9437","P9RdrService_d9437","Stopped","Manual","False"
+"WpcMonSvc","Parental Controls","Stopped","Manual","False"
+"SEMgrSvc","Payments and NFC/SE Manager","Stopped","Manual","False"
+"PenService_d9437","PenService_d9437","Stopped","Manual","False"
+"PerfHost","Performance Counter DLL Host","Stopped","Manual","False"
+"pla","Performance Logs & Alerts","Stopped","Manual","False"
+"PhoneSvc","Phone Service","Running","Manual","True"
+"PlugPlay","Plug and Play","Running","Manual","True"
+"WPDBusEnum","Portable Device Enumerator Service","Stopped","Manual","False"
+"Power","Power","Running","Automatic","False"
+"PrintDeviceConfigurationService","Print Device Configuration Service","Stopped","Manual","False"
+"Spooler","Print Spooler","Running","Automatic","True"
+"PrintNotify","Printer Extensions and Notifications","Stopped","Manual","False"
+"PrintScanBrokerService","PrintScanBrokerService","Stopped","Manual","False"
+"PrintWorkflowUserSvc_d9437","PrintWorkflow_d9437","Stopped","Manual","False"
+"wercplsupport","Problem Reports Control Panel Support","Stopped","Manual","False"
+"PcaSvc","Program Compatibility Assistant Service","Running","Automatic","True"
+"QWAVE","Quality Windows Audio Video Experience","Stopped","Manual","False"
+"RmSvc","Radio Management Service","Running","Manual","True"
+"RtkAudioUniversalService","Realtek Audio Universal Service","Running","Automatic","True"
+"TroubleshootingSvc","Recommended Troubleshooting Service","Stopped","Manual","False"
+"refsdedupsvc","ReFS Dedup Service","Stopped","Manual","False"
+"RasAuto","Remote Access Auto Connection Manager","Stopped","Manual","False"
+"RasMan","Remote Access Connection Manager","Running","Manual","True"
+"SessionEnv","Remote Desktop Configuration","Stopped","Manual","False"
+"TermService","Remote Desktop Services","Stopped","Manual","False"
+"UmRdpService","Remote Desktop Services UserMode Port Redirector","Stopped","Manual","False"
+"RpcSs","Remote Procedure Call (RPC)","Running","Automatic","False"
+"RpcLocator","Remote Procedure Call (RPC) Locator","Running","Manual","True"
+"RemoteRegistry","Remote Registry","Stopped","Disabled","False"
+"RetailDemo","Retail Demo Service","Stopped","Manual","False"
+"RemoteAccess","Routing and Remote Access","Stopped","Disabled","False"
+"RpcEptMapper","RPC Endpoint Mapper","Running","Automatic","False"
+"seclogon","Secondary Logon","Stopped","Manual","False"
+"SstpSvc","Secure Socket Tunneling Protocol Service","Running","Manual","True"
+"SamSs","Security Accounts Manager","Running","Automatic","False"
+"wscsvc","Security Center","Running","Automatic","True"
+"SensorDataService","Sensor Data Service","Stopped","Manual","False"
+"SensrSvc","Sensor Monitoring Service","Stopped","Manual","False"
+"SensorService","Sensor Service","Running","Manual","True"
+"LanmanServer","Server","Running","Automatic","True"
+"shpamsvc","Shared PC Account Manager","Stopped","Disabled","False"
+"ShellHWDetection","Shell Hardware Detection","Running","Automatic","True"
+"SCardSvr","Smart Card","Stopped","Manual","False"
+"ScDeviceEnum","Smart Card Device Enumeration Service","Stopped","Manual","False"
+"SCPolicySvc","Smart Card Removal Policy","Stopped","Manual","False"
+"SNMPTrap","SNMP Trap","Stopped","Manual","False"
+"sppsvc","Software Protection","Stopped","Automatic","False"
+"svsvc","Spot Verifier","Stopped","Manual","False"
+"SQLWriter","SQL Server VSS Writer","Running","Automatic","True"
+"SSDPSRV","SSDP Discovery","Running","Manual","True"
+"StateRepository","State Repository Service","Running","Automatic","True"
+"Steam Client Service","Steam Client Service","Stopped","Manual","False"
+"WiaRpc","Still Image Acquisition Events","Stopped","Manual","False"
+"StorSvc","Storage Service","Running","Manual","True"
+"TieringEngineService","Storage Tiers Management","Stopped","Manual","False"
+"OneSyncSvc_d9437","Sync Host_d9437","Stopped","Manual","False"
+"SysMain","SysMain","Running","Automatic","True"
+"SENS","System Event Notification Service","Running","Automatic","True"
+"SystemEventsBroker","System Events Broker","Running","Automatic","True"
+"ImControllerService","System Interface Foundation Service","Running","Automatic","True"
+"Schedule","Task Scheduler","Running","Automatic","True"
+"lmhosts","TCP/IP NetBIOS Helper","Running","Manual","True"
+"TapiSrv","Telephony","Stopped","Manual","False"
+"TextInputManagementService","Text Input Management Service","Running","Automatic","False"
+"Themes","Themes","Running","Automatic","True"
+"TimeBrokerSvc","Time Broker","Running","Manual","True"
+"UdkUserSvc_d9437","Udk User Service_d9437","Running","Manual","True"
+"UDCService","Universal Device Client Service","Running","Automatic","True"
+"UsoSvc","Update Orchestrator Service","Running","Automatic","True"
+"upnphost","UPnP Device Host","Stopped","Manual","False"
+"UserDataSvc_d9437","User Data Access_d9437","Running","Manual","True"
+"UnistoreSvc_d9437","User Data Storage_d9437","Running","Manual","True"
+"UserManager","User Manager","Running","Automatic","True"
+"ProfSvc","User Profile Service","Running","Automatic","True"
+"vds","Virtual Disk","Stopped","Manual","False"
+"VBoxSDS","VirtualBox system service","Stopped","Manual","False"
+"VSInstallerElevationService","Visual Studio Installer Elevation Service","Stopped","Manual","False"
+"VSS","Volume Shadow Copy","Stopped","Manual","False"
+"WaaSMedicSvc","WaaSMedicSvc","Stopped","Manual","False"
+"WalletService","WalletService","Stopped","Manual","False"
+"WarpJITSvc","Warp JIT Service","Stopped","Manual","False"
+"TokenBroker","Web Account Manager","Running","Manual","True"
+"webthreatdefsvc","Web Threat Defense Service","Running","Manual","True"
+"webthreatdefusersvc_d9437","Web Threat Defense User Service_d9437","Running","Automatic","True"
+"WebClient","WebClient","Stopped","Manual","False"
+"WFDSConMgrSvc","Wi-Fi Direct Services Connection Manager Service","Stopped","Manual","False"
+"WSAIFabricSvc","Windows AI Components Host","Running","Automatic","True"
+"Audiosrv","Windows Audio","Running","Automatic","True"
+"AudioEndpointBuilder","Windows Audio Endpoint Builder","Running","Automatic","True"
+"SDRSVC","Windows Backup","Running","Manual","True"
+"WbioSrvc","Windows Biometric Service","Stopped","Automatic","False"
+"FrameServer","Windows Camera Frame Server","Stopped","Manual","False"
+"FrameServerMonitor","Windows Camera Frame Server Monitor","Stopped","Manual","False"
+"wcncsvc","Windows Connect Now - Config Registrar","Stopped","Manual","False"
+"Wcmsvc","Windows Connection Manager","Running","Automatic","True"
+"mpssvc","Windows Defender Firewall","Running","Automatic","False"
+"WEPHOSTSVC","Windows Encryption Provider Host Service","Stopped","Manual","False"
+"WerSvc","Windows Error Reporting Service","Stopped","Disabled","False"
+"Wecsvc","Windows Event Collector","Stopped","Manual","False"
+"EventLog","Windows Event Log","Running","Automatic","True"
+"FontCache","Windows Font Cache Service","Running","Automatic","True"
+"whesvc","Windows Health and Optimized Experiences","Running","Automatic","True"
+"StiSvc","Windows Image Acquisition (WIA)","Running","Automatic","True"
+"wisvc","Windows Insider Service","Stopped","Manual","False"
+"msiserver","Windows Installer","Stopped","Manual","False"
+"LicenseManager","Windows License Manager Service","Running","Manual","True"
+"Winmgmt","Windows Management Instrumentation","Running","Automatic","True"
+"WManSvc","Windows Management Service","Stopped","Manual","False"
+"WMPNetworkSvc","Windows Media Player Network Sharing Service","Stopped","Manual","False"
+"midisrv","Windows MIDI Service","Stopped","Manual","False"
+"icssvc","Windows Mobile Hotspot Service","Stopped","Manual","False"
+"TrustedInstaller","Windows Modules Installer","Stopped","Manual","False"
+"FontCache3.0.0.0","Windows Presentation Foundation Font Cache 3.0.0.0","Stopped","Manual","False"
+"WpnService","Windows Push Notifications System Service","Running","Automatic","True"
+"WpnUserService_d9437","Windows Push Notifications User Service_d9437","Running","Automatic","True"
+"PushToInstall","Windows PushToInstall Service","Stopped","Manual","False"
+"WinRM","Windows Remote Management (WS-Management)","Stopped","Manual","False"
+"WSearch","Windows Search","Running","Automatic","True"
+"SecurityHealthService","Windows Security Service","Running","Manual","False"
+"W32Time","Windows Time","Running","Automatic","True"
+"wuauserv","Windows Update","Stopped","Manual","False"
+"wuappupsvc","Windows Update Automatic App Updater","Stopped","Manual","False"
+"ApxSvc","Windows Virtual Audio Device Proxy Service","Stopped","Manual","False"
+"WinHttpAutoProxySvc","WinHTTP Web Proxy Auto-Discovery Service","Running","Manual","False"
+"dot3svc","Wired AutoConfig","Stopped","Manual","False"
+"WlanSvc","WLAN AutoConfig","Running","Automatic","True"
+"wmiApSrv","WMI Performance Adapter","Running","Manual","True"
+"workfolderssvc","Work Folders","Stopped","Manual","False"
+"LanmanWorkstation","Workstation","Running","Automatic","True"
+"WwanSvc","WWAN AutoConfig","Stopped","Manual","False"
+"XboxGipSvc","Xbox Accessory Management Service","Stopped","Manual","False"
+"XboxService","XBOX Input Service","Stopped","Manual","False"
+"XblAuthManager","Xbox Live Auth Manager","Stopped","Manual","False"
+"XblGameSave","Xbox Live Game Save","Stopped","Manual","False"
+"XboxNetApiSvc","Xbox Live Networking Service","Stopped","Manual","False"
