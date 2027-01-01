@@ -1,21 +1,23 @@
-# &#x20;Hardware Inventory and Diagnostics
+# Hardware Inventory and Diagnostics
 
 
 
-### &#x20;  Project Information
+## Project Information
 
 * Project: Hardware and PC Diagnostics
 * Operating System: Windows 11
 * Date: 12/20/2026
-* Computer Name:
+* Computer Name: djslaptop
 
 
 
-1. ##### CPU Information
+### 1\. CPU Information
+
 * Processor: AMD Ryzen 5 7520U with Radeon Graphics
 * Number of cores: 4
 * Logical processors: 8
-* Maximum clock speed: 2,801 MHz (2.80 GHz)
+* Windows-reported maximum clock value: 2,801 MHz (2.80 GHz)
+* Manufacturer maximum boost clock: Up to 4.30 GHz
 
 
 
@@ -39,7 +41,7 @@ The processor was successfully identified. PowerShell returned the expected proc
 
 
 
-##### 2\. RAM Information
+### 2\. RAM Information
 
 * Manufacturer: Unknown (not reported by Windows)
 * Total installed RAM: 8 GB
@@ -78,10 +80,10 @@ Troubleshooting performed
 
 
 
-##### 3\. Storage Information
+### 3\. Storage Information
 
 * Manufacturer: KIOXIA
-* Drive name:KBG50ZNT256G LS
+* Drive name: KBG50ZNT256G LS
 * Drive type: SSD
 * Capacity: 256.06 GB
 * Health status: Healthy
@@ -123,11 +125,11 @@ Troubleshooting performed
 
 
 
-##### 4\. GPU Information
+### 4\. GPU Information
 
 * Graphics card: AMD Radeon(TM) 610M
 * Graphics type: Integrated graphics
-* Driver version: 32.0.214045.35002
+* Driver version: 32.0.21045.35002
 * Display resolution: 1920 x 1080
 * Color depth: 32-bit
 
@@ -160,9 +162,9 @@ Troubleshooting performed
 * Identified the driver version.
 * Retrieved the current display resolution.
 
-##### 
 
-##### 5\. Performance Monitoring
+
+### 5\. Performance Monitoring
 
 CPU Performance
 
@@ -200,10 +202,6 @@ The processor showed relatively low utilization during this snapshot. No CPU per
 
 
 
-However, memory utilization was approximately 88%, which may contribute to reduced system performance.
-
-
-
 Memory Performance
 
 * Installed RAM: 8 GB LPDDR5
@@ -211,7 +209,7 @@ Memory Performance
 * Memory in use: 4.3 GB
 * Available memory: 1.6 GB
 * Memory utilization: 74%
-* Hardware reserved: 2.2 GB
+* Memory not visible to Windows: Approximately 2.17 GB
 * Memory speed: 5500 MT/s
 * Slots used 2 of 2
 * Form factor: Row of chips
@@ -244,11 +242,11 @@ The computer successfully detected its installed memory. However, the amount of 
 
 
 
-The memory utilization indicates moderate-to-high uage during this inspection.
+The memory utilization indicates moderate-to-high usage during this inspection.
 
 
 
-Further investigstion may help determine how much memory is reserved for intergrated graphics and other hardware.
+Further investigation may help determine how much memory is reserved for integrated graphics and other hardware.
 
 
 
@@ -301,7 +299,7 @@ GPU Performance
 
 * Graphics card: AMD Radeon(TM) 610M
 * GPU utilization: 2%
-* GPU temperature: 35C
+* GPU temperature: 35°C
 * Dedicated GPU memory: 1.0 / 2.0 GB
 * Shared GPU memory: 0.2 / 2.9 GB
 * Total GPU memory usage: 1.2 / 4.9 GB
@@ -318,7 +316,7 @@ Task Manager identified the AMD Radeon 610M integrated graphics processor.
 
 
 
-During the inspection, GPU utilization was approximately 2%, and the reported GPU temperature was 35c.
+During the inspection, GPU utilization was approximately 2%, and the reported GPU temperature was 35°C.
 
 
 
@@ -348,9 +346,9 @@ Troubleshooting performed
 * Reviewed dedicated and shared GPU memory.
 * Identified the graphics driver and DirectX version.
 
-##### 
 
-##### 6\. Device Manager Findings
+
+### 6\. Device Manager Findings
 
 
 
@@ -496,7 +494,7 @@ Troubleshooting performed
 
 
 
-Bluetooth Peripheral Device—Driver Investigation
+Bluetooth Peripheral Device - Driver Investigation
 
 
 
@@ -528,7 +526,7 @@ No changes were made to the device or its driver.
 
 
 
-Bluetooth Peripheral Device—Hardware ID Investigation
+Bluetooth Peripheral Device - Hardware ID Investigation
 
 
 
@@ -572,7 +570,7 @@ Further investigation is required to identify the accessory and determine whethe
 
 
 
-Bluetooth Peripheral Device—Hardware ID Findings
+Bluetooth Peripheral Device - Hardware ID Findings
 
 
 
@@ -613,7 +611,7 @@ No driver changes were performed.
 
 
 
-Bluetooth Peripheral Device—Compatible ID Investigation
+Bluetooth Peripheral Device - Compatible ID Investigation
 
 
 
@@ -857,7 +855,7 @@ Conclusion: No immediate hardware problem was identified through this Device Man
 
 
 
-##### 7\. Event Viewer and BitLocker Investigation
+### 7\. Event Viewer and BitLocker Investigation
 
 
 
@@ -927,7 +925,7 @@ Findings 4: Windows System Log Cleared
 
 
 
-Additional Note—system Log Clearing
+Additional Note - System Log Clearing
 
 
 
@@ -956,9 +954,8 @@ Finding 5: Kernel-Power Investigation
 * Current matching events: 0
 * Historical findings from IT Project 1:
 
-&#x20;  - December 4, 2026: Kernel-Power Event ID 41.
-
-&#x20;  - December 11, 2026: Kernel-Power Event ID 41.
+  - December 4, 2026: Kernel-Power Event ID 41.
+  - December 11, 2026: Kernel-Power Event ID 41.
 
 
 
@@ -966,7 +963,9 @@ Assessment: Previous investigation identified unexpected shutdown events. The cu
 
 
 
-##### 8\. Hardware Assessment
+### 8\. Hardware Assessment
+
+
 
 1. CPU Assessment
 
@@ -985,8 +984,8 @@ Assessment: Previous investigation identified unexpected shutdown events. The cu
 
 * Installed memory: 8 GB
 * Usable memory: Approximately 5.8 GB
-* Hardware reserved: 2.2 GB
-* Assessment: The computer has limited available memory for demanding multitasking. emory pressure may contribute to slow performance.
+* Memory not visible to Windows: Approximately 2.17 GB
+* Assessment: The computer has limited available memory for demanding multitasking. Memory pressure may contribute to slow performance.
 
 
 
@@ -1007,9 +1006,9 @@ Assessment: Previous investigation identified unexpected shutdown events. The cu
 
 
 * Graphics: AMD Radeon 610M
-* Temperature during monitoring: 35℃
+* Temperature during monitoring: 35°C
 * Utilization during monitoring: 2%
-* Assessment: The graphics adapted was detected successfully. No obvious problem was identified during the recorded snapshot.
+* Assessment: The graphics adapter was detected successfully. No obvious problem was identified during the recorded snapshot.
 
 
 
@@ -1025,19 +1024,13 @@ Assessment: Previous investigation identified unexpected shutdown events. The cu
 
 
 
-6\. Overall Hardware Assessment
+#### 6\. Overall Hardware Assessment
 
 
 
-The computer's main hardware components are detected and Windows reports the SSD as healthy. The most noticeable limitation is the 8 GB of installed RAM, with approximately 5.8 GB available to Windows
+The computer's main hardware components were detected successfully, and Windows reports the KIOXIA SSD as healthy. The primary performance limitation identified is the 8 GB RAM configuration, of which approximately 5.83 GB is visible to Windows. Historical unexpected shutdown events were also identified and should be monitored if they occur again.
 
-
-
-Historical unexpected shutdown events are also worth monitoring.
-
-
-
-Overall conclusion: The computer is operational based on the inspections performed. No confirmed hardware failure was identified, but memory limitations and historical unexpected shutdowns are areas for further investigation.
+Overall conclusion: The computer is operational based on the inspections performed. No confirmed hardware failure was identified. Memory limitations and historical unexpected shutdowns remain areas for further investigation.
 
 
 
@@ -1062,7 +1055,7 @@ Results:
 
 
 
-Assessment: Windows can access approximately 5.83 GB of the installed 8 GB RAM. The remaining memory is not visible to Windows. Further investigation would be required memory is not visible to Windows. Further investigation would be required to identify the exact allocation.
+Assessment: Windows can access approximately 5.83 GB of the installed 8 GB RAM. The remaining approximately 2.17 GB is not visible to Windows. Its exact allocation has not been confirmed.
 
 
 
@@ -1090,11 +1083,11 @@ Findings:
 
 
 
-Assessment: Lenovo confirms that this model uses soldered memory. Its integrated graphics use shared system memory. The exact allocation responsible for all hardware-reserved memory has not been established.
+Assessment: Lenovo specifications confirm that this model uses soldered, non-upgradeable memory. The integrated Radeon graphics use shared system memory, but the exact allocation responsible for all hardware-reserved memory has not been established.
 
 
 
-Conclusion: The computer's 8 GB RAM configuration is a hardware limitation for demanding multitasking. A Ram upgrade is not supported.
+Conclusion: The computer's 8 GB RAM configuration is a hardware limitation for demanding multitasking. A RAM upgrade is not supported.
 
 
 
@@ -1112,9 +1105,9 @@ Results:
 
 
 
-* Memory devices reported: 2
-* Maximum capacity reported: 8,388,608 KB (8GB)
-* Extended maximum capacity: 8,388,608 KB (8GB)
+* Memory devices reported by firmware: 2
+* Maximum capacity reported: 8,388,608 KB (8 GB)
+* Extended maximum capacity: 8,388,608 KB (8 GB)
 
 
 
@@ -1122,9 +1115,11 @@ Assessment: The firmware-reported maximum capacity agrees with the 8 GB currentl
 
 
 
-Conclusion: The computer has an \* GB memory configuration with no supported RAM upgrade. The exact cause of the approximately 2.17 GB hardware reservation remains unconfirmed.
+Conclusion: The computer has an 8 GB memory configuration with no supported RAM upgrade. The exact cause of the approximately 2.17 GB hardware reservation remains unconfirmed.
 
-##### 9\. Lessons Learned | Hardware Troubleshooting and Recommendations
+
+
+### 9\. Lessons Learned | Hardware Troubleshooting and Recommendations
 
 
 
@@ -1132,7 +1127,7 @@ Conclusion: The computer has an \* GB memory configuration with no supported RAM
 
 Finding: The computer has 8 GB of installed RAM, with approximately 5.83 GB visible to Windows.
 
-Recommendation: Close unnecessary applications, reduce the number of open browser tab, and monitor memory usage through Task Manager
+Recommendation: Close unnecessary applications, reduce the number of open browser tabs, and monitor memory usage through Task Manager.
 
 Reason: Limited available memory can affect multitasking and application responsiveness.
 
@@ -1140,7 +1135,7 @@ Reason: Limited available memory can affect multitasking and application respons
 
 Finding: Approximately 2.17 GB is not visible to Windows.
 
-Recommendation: Review Lenovo documentation and monitor memory allocation. Avoid changing BIOS settings without conforming the cause
+Recommendation: Review Lenovo documentation and monitor memory allocation. Avoid changing BIOS settings without confirming the cause.
 
 Reason: The exact cause of the hardware-reserved memory has not been established.
 
@@ -1160,19 +1155,11 @@ Recommendation: Maintain regular backups and periodically check SSD health.
 Reason: Regular backups help protect important data if a storage problem develops.
 5. Device Manager
 
+Finding: Five entries under Other devices remained unidentified during the inspection.
 
+Recommendation: Investigate the hardware IDs and compatible IDs of unidentified devices before installing or changing drivers.
 
-Finding: The KIOXIA NVMe SSD reports Healthy and Operational Status OK.
-
-
-
-Recommendation: Maintain regular backups and periodically check SSD health.
-
-
-
-Reason: Regular backups help protect important data if a storage problem develops.
-
-
+Reason: Identifying devices before making driver changes helps prevent unnecessary driver installations and troubleshooting errors.
 
 Additional Memory Performance Test
 
@@ -1190,7 +1177,7 @@ Assessment: Windows reported zero pages per second during this individual sample
 
 
 
-Additional Memory Performance Test
+Five-Sample Memory Performance Test
 
 
 
@@ -1257,7 +1244,7 @@ Result:
 
 
 
-&#x20;   AutomaticManagedPagefile: True
+AutomaticManagedPagefile: True
 
 
 
@@ -1357,7 +1344,7 @@ Assessment:
 
 
 
-No Windows Memory Diagnostic results were available in the System event log during this investigation. This does not confirm that the physical RAM has passed or failed a diagnostic test. A separate memory diagnostic would be required to test the RAM directly.
+No Windows Memory Diagnostic results were available in the System event log during this investigation. This finding does not establish whether the physical RAM passed or failed a diagnostic test. The results of the separate Windows Memory Diagnostic investigation are documented independently in this report.
 
 
 
@@ -1396,7 +1383,7 @@ Assessment:
 
 
 
-BitLocker protection remained enabled after recovery. The drive was 100% encrypted and unlocked. The recovery prompt should be documented, but it does not independently establish a hardware or encryption failure.
+After the recovery key was entered, BitLocker protection remained enabled. The drive was fully encrypted and unlocked. The recovery prompt should be documented, but it does not independently establish a hardware or encryption failure.
 
 
 
@@ -1429,7 +1416,7 @@ BitLocker Recovery Observation
 
 
 
-During the diagnostic restart, Windows requested the BitLocker recovery key. After entering the recovery key, Windows started normally. A follow-up BitLocker status check confirmed that the C: drive remained 100% encrypted with Protection Status set to On.
+The BitLocker recovery prompt encountered during the diagnostic restart is documented in the earlier BitLocker Verification After Memory Diagnostic Restart section.
 
 
 
@@ -1459,11 +1446,7 @@ Assessment:
 
 Windows reports that the KIOXIA NVMe SSD is Healthy and operating normally. No current drive-health warning was detected during this inspection. Regular backups are still recommended because a healthy status does not guarantee that a storage device cannot fail.
 
-#### 10\. Screenshots | Final Hardware Inventory Report and Portfolio Review
-
-
-
-IT Project 2 — Final Hardware Inventory Report
+IT Project 2 - Final Hardware Inventory Report
 
 Project Overview
 
@@ -1501,3 +1484,32 @@ This project provided practical experience with Windows hardware identification,
 
 The collected information provides a documented hardware baseline that can be used for future troubleshooting and maintenance.
 
+### 10\. Screenshots | Final Hardware Inventory Report and Portfolio Review
+* [Screenshot 01— CPU Information](<Screenshots/Screenshot 01— CPU Information.png>)
+* [Screenshot 02— RAM Information](<Screenshots/Screenshot 02— RAM Information.png>)
+* [Screenshot 03— Storage Information](<Screenshots/Screenshot 03— Storage Information.png>)
+* [Screenshot 04— GPU Information](<Screenshots/Screenshot 04— GPU Information.png>)
+* [Screenshot 05— Task Manager CPU  ](<Screenshots/Screenshot 05— Task Manager CPU  .png>)
+* [Screenshot 06— Task Manager Memory](<Screenshots/Screenshot 06— Task Manager Memory.png>)
+* [Screenshot 07— Task Manager Disk](<Screenshots/Screenshot 07— Task Manager Disk.png>)
+* [Screenshot 08— Task Manager GPU](<Screenshots/Screenshot 08— Task Manager GPU.png>)
+* [Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device — Driver](<Screenshots/Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device — Driver.png>)
+* [Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device —Detail— Hardware IDs ](<Screenshots/Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device —Detail— Hardware IDs .png>)
+* [Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device —Detail](<Screenshots/Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device —Detail.png>)
+* [Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device—General ](<Screenshots/Screenshot 09— Device Manager— Other Device—Bluetooth Peripheral Device—General .png>)
+* [Screenshot 09— Device Manager— Other Device—JL_SPP](<Screenshots/Screenshot 09— Device Manager— Other Device—JL_SPP.png>)
+* [Screenshot 09— Device Manager— Other Device—RFCOMM COM](<Screenshots/Screenshot 09— Device Manager— Other Device—RFCOMM COM.png>)
+* [Screenshot 09— Device Manager— Other Device—Spp1](<Screenshots/Screenshot 09— Device Manager— Other Device—Spp1.png>)
+* [Screenshot 09— Device Manager— Other Device—WATCH](<Screenshots/Screenshot 09— Device Manager— Other Device—WATCH.png>)
+* [Screenshot 09— Device Manager—Other Device ](<Screenshots/Screenshot 09— Device Manager—Other Device .png>)
+* [Screenshot 09—Device Manager](<Screenshots/Screenshot 09—Device Manager.png>)
+* [Screenshot 10— Event Viewer](<Screenshots/Screenshot 10— Event Viewer.png>)
+* [Screenshot 11— Memory Activity](<Screenshots/Screenshot 11— Memory Activity.png>)
+* [Screenshot 12— Paging File Usage](<Screenshots/Screenshot 12— Paging File Usage.png>)
+* [Screenshot 13— Automatic Paging File Management](<Screenshots/Screenshot 13— Automatic Paging File Management.png>)
+* [Screenshot 14— Physical Memory Usage](<Screenshots/Screenshot 14— Physical Memory Usage.png>)
+* [Screenshot 15— Top Memory-Using Processes](<Screenshots/Screenshot 15— Top Memory-Using Processes.png>)
+* [Screenshot 16— Memory Diagnostic Documented Result](<Screenshots/Screenshot 16— Memory Diagnostic Documented Result.png>)
+* [Screenshot 17— BitLocker](<Screenshots/Screenshot 17— BitLocker.png>)
+* [Screenshot 18— Final SSD Health Check](<Screenshots/Screenshot 18— Final SSD Health Check.png>)
+* [Screenshot 19— Final Hardware Inventory Report](<Screenshots/Screenshot 19— Final Hardware Inventory Report.png>)
